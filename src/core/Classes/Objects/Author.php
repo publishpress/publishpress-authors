@@ -682,8 +682,10 @@ class Author
             $url   = '';
             $url2x = '';
             if (!empty($avatar_attachment_id)) {
-                $url   = wp_get_attachment_image_url($avatar_attachment_id, $size);
-                $url2x = wp_get_attachment_image_url($avatar_attachment_id, $size * 2);
+                // The Media API expects a registered size name or a [width, height] array.
+                $avatar_size = (int)$size;
+                $url         = wp_get_attachment_image_url($avatar_attachment_id, [$avatar_size, $avatar_size]);
+                $url2x       = wp_get_attachment_image_url($avatar_attachment_id, [$avatar_size * 2, $avatar_size * 2]);
             }
 
             // Check if it should return the default avatar.
