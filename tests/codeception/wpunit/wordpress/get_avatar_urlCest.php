@@ -31,7 +31,7 @@ class get_avatar_urlCest
             realpath(TESTS_ROOT_PATH . '/_data/avatar1.png')
         );
         update_term_meta($author->term_id, 'avatar', $attachmentId);
-        $expectedAvatarUrl = wp_get_attachment_image_url($attachmentId, 96);
+        $expectedAvatarUrl = wp_get_attachment_image_url($attachmentId, [96, 96]);
 
         $avatarUrl = get_avatar_url($userID);
 
@@ -49,7 +49,7 @@ class get_avatar_urlCest
             realpath(TESTS_ROOT_PATH . '/_data/avatar1.png')
         );
         update_term_meta($author->term_id, 'avatar', $attachmentId);
-        $expectedAvatarUrl = wp_get_attachment_image_url($attachmentId, 96);
+        $expectedAvatarUrl = wp_get_attachment_image_url($attachmentId, [96, 96]);
 
         $avatarUrl = get_avatar_url($author->ID);
 
