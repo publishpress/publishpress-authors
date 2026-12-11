@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 * Fixed: Prevent the WordPress 7.0 block editor from crashing when adding the Authors Box from the quick inserter, #2590
 * Fixed: Use the requested image dimensions when displaying custom author avatars, #2594
 * Fixed: Include the post author's profile fields in Yoast SEO structured data on posts with multiple authors, #2597
+* Fixed: Keep request content from being interpreted as shortcodes in Author Index links and search fields.
 
 [4.20.1] - 17 November, 2026
 
