@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 * Fixed: Include the post author's profile fields in Yoast SEO structured data on posts with multiple authors, #2597
 * Fixed: Keep request content from being interpreted as shortcodes in Author Index links and search fields.
 * Fixed: Prevent author managers from changing the roles of linked user accounts they cannot edit.
+* Fixed: Restrict custom author fields to users with field-management permission and block reserved account-field slugs.
 
 [4.20.1] - 17 November, 2026
 

@@ -1450,6 +1450,8 @@ class Author_Editor
             'capabilities',
             'user_capabilities',
             $wpdb->prefix . 'capabilities',
+            'user_login',
+            'user_email',
             'user_pass',
             'user_activation_key',
             'user_status',
