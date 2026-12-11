@@ -1,5 +1,13 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+[4.20.2] - 14 December, 2026
+
+* Update: Store keys through the shared license screen
+* Changed: In Pro, manage new license keys through the PublishPress Hub. Sites with a saved key can still activate or reset it from Settings > License, #361 (Pro)
+* Fixed: Prevent the WordPress 7.0 block editor from crashing when adding the Authors Box from the quick inserter, #2590
+* Fixed: Use the requested image dimensions when displaying custom author avatars, #2594
+* Fixed: Include the post author's profile fields in Yoast SEO structured data on posts with multiple authors, #2597
+
 [4.20.1] - 17 November, 2026
 
 * Update: Require PHP 8.2 and show a compatibility notice on older PHP versions.
