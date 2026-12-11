@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the PublishPress Authors plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Authors 4.20.0\n"
+"Project-Id-Version: PublishPress Authors 4.20.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T07:29:08+00:00\n"
+"POT-Creation-Date: 2026-12-11T07:15:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-authors\n"
@@ -44,14 +44,19 @@ msgstr ""
 msgid "https://publishpress.com"
 msgstr ""
 
+#: includes.php:40
+#, php-format
+msgid "You're using PublishPress Authors Free. The Pro version has more features and support. %1$sUpgrade to Pro%2$s"
+msgstr ""
+
 #: includes.php:64
-#: src/modules/author-boxes/author-boxes.php:3332
-#: src/modules/author-categories/author-categories.php:777
+#: src/modules/author-boxes/author-boxes.php:3344
+#: src/modules/author-categories/author-categories.php:787
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:534
 #: src/modules/author-custom-fields/author-custom-fields.php:995
 #: src/modules/author-custom-fields/author-custom-fields.php:1048
-#: src/modules/author-list/author-list.php:1700
-#: src/modules/author-list/author-list.php:1738
+#: src/modules/author-list/author-list.php:1707
+#: src/modules/author-list/author-list.php:1745
 msgid "Upgrade to Pro"
 msgstr ""
 
@@ -110,7 +115,7 @@ msgstr ""
 
 #: src/core/Authors_Widget.php:23
 #: src/modules/elementor-integration/Modules/AuthorsList/AuthorsListWidget.php:103
-#: src/modules/multiple-authors/multiple-authors.php:1773
+#: src/modules/multiple-authors/multiple-authors.php:1780
 msgid "Authors List"
 msgstr ""
 
@@ -120,14 +125,14 @@ msgstr ""
 
 #: src/core/Authors_Widget.php:133
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1334
-#: src/modules/author-list/author-list.php:677
+#: src/modules/author-list/author-list.php:684
 #: src/modules/author-list/classes/AuthorListTable.php:155
 msgid "Title"
 msgstr ""
 
 #: src/core/Authors_Widget.php:134
 #: src/core/Widget.php:130
-#: src/modules/author-list/author-list.php:686
+#: src/modules/author-list/author-list.php:693
 #: src/modules/author-list/classes/AuthorListTable.php:156
 #: src/modules/author-pages/author-pages.php:118
 msgid "Layout"
@@ -149,7 +154,7 @@ msgstr ""
 #: src/core/Authors_Widget.php:502
 #: src/core/Classes/Post_Editor.php:97
 #: src/core/Classes/Post_Editor.php:222
-#: src/core/Mcp/Settings.php:95
+#: src/core/Mcp/Settings.php:96
 #: src/core/Plugin.php:888
 #: src/core/Plugin.php:1835
 #: src/core/Traits/Author_box.php:209
@@ -159,21 +164,21 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:449
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:535
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:626
-#: src/modules/author-categories/author-categories.php:825
-#: src/modules/author-list/author-list.php:749
-#: src/modules/author-list/author-list.php:763
+#: src/modules/author-categories/author-categories.php:835
+#: src/modules/author-list/author-list.php:756
+#: src/modules/author-list/author-list.php:770
 #: src/modules/editflow-integration/editflow-integration.php:118
-#: src/modules/multiple-authors/multiple-authors.php:471
-#: src/modules/multiple-authors/multiple-authors.php:472
-#: src/modules/multiple-authors/multiple-authors.php:520
-#: src/modules/multiple-authors/multiple-authors.php:521
-#: src/modules/multiple-authors/multiple-authors.php:540
-#: src/modules/multiple-authors/multiple-authors.php:1560
+#: src/modules/multiple-authors/multiple-authors.php:478
+#: src/modules/multiple-authors/multiple-authors.php:479
+#: src/modules/multiple-authors/multiple-authors.php:527
+#: src/modules/multiple-authors/multiple-authors.php:528
+#: src/modules/multiple-authors/multiple-authors.php:547
+#: src/modules/multiple-authors/multiple-authors.php:1567
 msgid "Authors"
 msgstr ""
 
 #: src/core/Authors_Widget.php:142
-#: src/modules/author-list/author-list.php:815
+#: src/modules/author-list/author-list.php:822
 msgid "Order"
 msgstr ""
 
@@ -207,42 +212,42 @@ msgstr ""
 
 #: src/core/Authors_Widget.php:193
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1346
-#: src/modules/author-list/author-list.php:819
+#: src/modules/author-list/author-list.php:826
 msgid "Ascending"
 msgstr ""
 
 #: src/core/Authors_Widget.php:194
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1347
-#: src/modules/author-list/author-list.php:820
+#: src/modules/author-list/author-list.php:827
 msgid "Descending"
 msgstr ""
 
 #: src/core/Authors_Widget.php:197
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:101
-#: src/modules/author-list/author-list.php:804
+#: src/modules/author-list/author-list.php:811
 msgid "Name"
 msgstr ""
 
 #: src/core/Authors_Widget.php:198
-#: src/modules/author-list/author-list.php:805
+#: src/modules/author-list/author-list.php:812
 msgid "Post Counts"
 msgstr ""
 
 #: src/core/Authors_Widget.php:199
 #: src/core/Classes/Author_Editor.php:369
 #: src/modules/author-custom-fields/author-custom-fields.php:933
-#: src/modules/author-list/author-list.php:806
-#: src/modules/multiple-authors/multiple-authors.php:440
-#: src/modules/multiple-authors/multiple-authors.php:2377
+#: src/modules/author-list/author-list.php:813
+#: src/modules/multiple-authors/multiple-authors.php:447
+#: src/modules/multiple-authors/multiple-authors.php:2384
 msgid "First Name"
 msgstr ""
 
 #: src/core/Authors_Widget.php:200
 #: src/core/Classes/Author_Editor.php:374
 #: src/modules/author-custom-fields/author-custom-fields.php:941
-#: src/modules/author-list/author-list.php:807
-#: src/modules/multiple-authors/multiple-authors.php:441
-#: src/modules/multiple-authors/multiple-authors.php:2378
+#: src/modules/author-list/author-list.php:814
+#: src/modules/multiple-authors/multiple-authors.php:448
+#: src/modules/multiple-authors/multiple-authors.php:2385
 msgid "Last Name"
 msgstr ""
 
@@ -278,7 +283,7 @@ msgid "Search Box"
 msgstr ""
 
 #: src/core/Authors_Widget.php:492
-#: src/modules/author-list/author-list.php:448
+#: src/modules/author-list/author-list.php:455
 msgid "Search"
 msgstr ""
 
@@ -309,7 +314,7 @@ msgstr ""
 #: src/modules/author-categories/author-categories.php:312
 #: src/modules/author-categories/author-categories.php:400
 #: src/modules/author-custom-fields/author-custom-fields.php:1087
-#: src/modules/author-list/author-list.php:1814
+#: src/modules/author-list/author-list.php:1821
 msgid "Security error. Kindly reload this page and try again"
 msgstr ""
 
@@ -355,31 +360,31 @@ msgstr ""
 #: src/core/Classes/Author_Editor.php:49
 #: src/core/Classes/Author_Editor.php:379
 #: src/modules/author-custom-fields/author-custom-fields.php:949
-#: src/modules/multiple-authors/multiple-authors.php:442
+#: src/modules/multiple-authors/multiple-authors.php:449
 msgid "Email"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:50
-#: src/modules/author-list/author-list.php:748
-#: src/modules/author-list/author-list.php:762
+#: src/modules/author-list/author-list.php:755
+#: src/modules/author-list/author-list.php:769
 msgid "Author Type"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:118
 #: src/core/Classes/Author_Editor.php:945
-#: src/modules/author-list/author-list.php:1619
+#: src/modules/author-list/author-list.php:1626
 msgid "Guest Author With User Account"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:120
 #: src/core/Classes/Author_Editor.php:939
-#: src/modules/author-list/author-list.php:1618
+#: src/modules/author-list/author-list.php:1625
 msgid "Registered Author With User Account"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:122
 #: src/core/Classes/Author_Editor.php:952
-#: src/modules/author-list/author-list.php:1620
+#: src/modules/author-list/author-list.php:1627
 msgid "Guest Author With No User Account"
 msgstr ""
 
@@ -398,24 +403,24 @@ msgid "Create Author Profile"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:314
-#: src/modules/author-list/author-list.php:432
+#: src/modules/author-list/author-list.php:439
 #: src/modules/author-pages/author-pages.php:117
-#: src/modules/multiple-authors/multiple-authors.php:3462
+#: src/modules/multiple-authors/multiple-authors.php:3469
 msgid "General"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:317
-#: src/modules/author-boxes/author-boxes.php:1538
-#: src/modules/multiple-authors/multiple-authors.php:445
+#: src/modules/author-boxes/author-boxes.php:1550
+#: src/modules/multiple-authors/multiple-authors.php:452
 msgid "Avatar"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:346
-#: src/core/Mcp/Settings.php:94
+#: src/core/Mcp/Settings.php:95
 #: src/core/Plugin.php:610
-#: src/modules/author-boxes/author-boxes.php:2455
-#: src/modules/author-categories/author-categories.php:824
-#: src/modules/author-categories/author-categories.php:826
+#: src/modules/author-boxes/author-boxes.php:2467
+#: src/modules/author-categories/author-categories.php:834
+#: src/modules/author-categories/author-categories.php:836
 #: src/views/authors_table.html.php:21
 msgid "Author"
 msgstr ""
@@ -425,8 +430,8 @@ msgid "Registered User"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:363
-#: src/modules/author-boxes/author-boxes.php:1546
-#: src/modules/multiple-authors/multiple-authors.php:444
+#: src/modules/author-boxes/author-boxes.php:1558
+#: src/modules/multiple-authors/multiple-authors.php:451
 msgid "Biographical Info"
 msgstr ""
 
@@ -435,7 +440,7 @@ msgid "Avatar Source"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:391
-#: src/modules/multiple-authors/multiple-authors.php:1301
+#: src/modules/multiple-authors/multiple-authors.php:1308
 msgid "Default Avatar"
 msgstr ""
 
@@ -449,7 +454,7 @@ msgid "Custom image"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:406
-#: src/modules/multiple-authors/multiple-authors.php:2431
+#: src/modules/multiple-authors/multiple-authors.php:2438
 msgid "Alternative Text"
 msgstr ""
 
@@ -467,7 +472,7 @@ msgstr ""
 
 #: src/core/Classes/Author_Editor.php:425
 #: src/modules/author-custom-fields/author-custom-fields.php:958
-#: src/modules/multiple-authors/multiple-authors.php:443
+#: src/modules/multiple-authors/multiple-authors.php:450
 msgid "Website"
 msgstr ""
 
@@ -490,13 +495,13 @@ msgstr ""
 
 #: src/core/Classes/Author_Editor.php:551
 #: src/core/Classes/Author_Editor.php:603
-#: src/modules/multiple-authors/multiple-authors.php:2419
+#: src/modules/multiple-authors/multiple-authors.php:2426
 msgid "Select image"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:555
 #: src/core/Classes/Author_Editor.php:607
-#: src/modules/multiple-authors/multiple-authors.php:2423
+#: src/modules/multiple-authors/multiple-authors.php:2430
 msgid "Remove this image"
 msgstr ""
 
@@ -529,7 +534,7 @@ msgid "User Account"
 msgstr ""
 
 #: src/core/Classes/Author_Editor.php:1047
-#: src/modules/multiple-authors/multiple-authors.php:4430
+#: src/modules/multiple-authors/multiple-authors.php:4437
 msgid "Sync author and user fields"
 msgstr ""
 
@@ -637,7 +642,7 @@ msgstr ""
 #: src/core/Classes/Post_Editor.php:649
 #: src/core/Classes/Post_Editor.php:655
 #: src/core/Plugin.php:1659
-#: src/modules/multiple-authors/multiple-authors.php:3035
+#: src/modules/multiple-authors/multiple-authors.php:3042
 msgid "Search for an author"
 msgstr ""
 
@@ -650,8 +655,8 @@ msgid "Search for an user"
 msgstr ""
 
 #: src/core/Classes/Post_Editor.php:782
-#: src/modules/author-boxes/author-boxes.php:568
-#: src/modules/author-boxes/author-boxes.php:688
+#: src/modules/author-boxes/author-boxes.php:580
+#: src/modules/author-boxes/author-boxes.php:700
 msgid "Author Box"
 msgstr ""
 
@@ -698,7 +703,7 @@ msgid "Authors deleted."
 msgstr ""
 
 #: src/core/Classes/Term_Editor.php:79
-#: src/modules/multiple-authors/multiple-authors.php:3566
+#: src/modules/multiple-authors/multiple-authors.php:3573
 msgid "Author URL"
 msgstr ""
 
@@ -842,7 +847,7 @@ msgid "Yes, this is a Social Profile"
 msgstr ""
 
 #: src/core/CustomFieldsModel.php:115
-#: src/modules/author-list/author-list.php:639
+#: src/modules/author-list/author-list.php:646
 msgid "Select an option"
 msgstr ""
 
@@ -1425,256 +1430,256 @@ msgstr ""
 msgid "Change one discovered optional module switch. Autoloaded/core modules cannot be disabled. Does not change individual feature settings or author fields. dry_run previews without saving; refresh the MCP connection after enabling a module."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:63
+#: src/core/Mcp/Settings.php:64
 msgid "Show Author Box below content"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:64
+#: src/core/Mcp/Settings.php:65
 msgid "Show Author Box above content"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:65
+#: src/core/Mcp/Settings.php:66
 msgid "Force empty author"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:66
+#: src/core/Mcp/Settings.php:67
 msgid "Username in search field"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:67
+#: src/core/Mcp/Settings.php:68
 msgid "Enable plugin author pages"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:68
+#: src/core/Mcp/Settings.php:69
 msgid "Show author pages bio"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:69
+#: src/core/Mcp/Settings.php:70
 msgid "Show author post featured image"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:70
+#: src/core/Mcp/Settings.php:71
 msgid "Link author post featured image"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:71
+#: src/core/Mcp/Settings.php:72
 msgid "Show author post excerpt"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:72
+#: src/core/Mcp/Settings.php:73
 msgid "Remove single user map restriction"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:73
+#: src/core/Mcp/Settings.php:74
 msgid "Show author post authors"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:74
+#: src/core/Mcp/Settings.php:75
 msgid "Show author post date"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:75
+#: src/core/Mcp/Settings.php:76
 msgid "Show author post comments"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:76
+#: src/core/Mcp/Settings.php:77
 msgid "Show author post category"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:77
+#: src/core/Mcp/Settings.php:78
 msgid "Show author post tags"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:78
+#: src/core/Mcp/Settings.php:79
 msgid "Show author post readmore"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:79
+#: src/core/Mcp/Settings.php:80
 msgid "Hide author pages empty posts message"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:80
+#: src/core/Mcp/Settings.php:81
 msgid "Show author page title"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:81
+#: src/core/Mcp/Settings.php:82
 msgid "Disable quick edit author box"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:82
+#: src/core/Mcp/Settings.php:83
 msgid "Enable font awesome"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:83
+#: src/core/Mcp/Settings.php:84
 msgid "Allow guest authors without a user account"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:84
+#: src/core/Mcp/Settings.php:85
 msgid "Author boxes opt out"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:85
+#: src/core/Mcp/Settings.php:86
 msgid "Allow author multiple categories"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:86
+#: src/core/Mcp/Settings.php:87
 msgid "Allow guest authors with a user account"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:87
+#: src/core/Mcp/Settings.php:88
 msgid "Show editor author box selection"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:88
+#: src/core/Mcp/Settings.php:89
 msgid "Default avatar decorative"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:89
+#: src/core/Mcp/Settings.php:90
 msgid "Translate author taxonomy"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:90
+#: src/core/Mcp/Settings.php:91
 msgid "Allow administrators to edit other administrator profiles"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:92
+#: src/core/Mcp/Settings.php:93
 msgid "Show email link in legacy Author Box"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:93
+#: src/core/Mcp/Settings.php:94
 msgid "Show website link in legacy Author Box"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:96
+#: src/core/Mcp/Settings.php:97
 msgid "Legacy Author Box color scheme"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:99
+#: src/core/Mcp/Settings.php:100
 msgid "Choose a native Author Box layout ID or slug from discovery."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:113
-#: src/modules/multiple-authors/multiple-authors.php:2225
+#: src/core/Mcp/Settings.php:120
+#: src/modules/multiple-authors/multiple-authors.php:2232
 msgid "List"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:113
-#: src/modules/multiple-authors/multiple-authors.php:2226
+#: src/core/Mcp/Settings.php:120
+#: src/modules/multiple-authors/multiple-authors.php:2233
 msgid "Grid"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:122
+#: src/core/Mcp/Settings.php:129
 msgid "Positive pixel size, or an empty string to use the native image size."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:131
+#: src/core/Mcp/Settings.php:138
 msgid "Pro: display PublishPress branding."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:133
+#: src/core/Mcp/Settings.php:140
 msgid "Roles available when mapping existing WordPress users to authors."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:134
+#: src/core/Mcp/Settings.php:141
 msgid "Automatically create author profiles for new users in these roles."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:135
+#: src/core/Mcp/Settings.php:142
 msgid "Default author taxonomy term ID for new posts; zero uses native defaults."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:136
+#: src/core/Mcp/Settings.php:143
 msgid "Existing WordPress user ID used as the core post author for guest bylines."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:137
+#: src/core/Mcp/Settings.php:144
 msgid "Native guest account setting. MCP profile actions only link existing accounts and never create user accounts."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:138
+#: src/core/Mcp/Settings.php:145
 msgid "Posts per author page: -1 shows all posts; zero uses the native default of 10."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:224
+#: src/core/Mcp/Settings.php:248
 msgid "Use exact setting types from discovery."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:229
+#: src/core/Mcp/Settings.php:253
 msgid "Role lists require role-name strings from discovery."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:239
+#: src/core/Mcp/Settings.php:263
 msgid "Post type switches require true or false."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:242
+#: src/core/Mcp/Settings.php:266
 msgid "This post type is enabled by site code and cannot be disabled here."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:251
+#: src/core/Mcp/Settings.php:275
 msgid "Choose an existing default author profile."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:254
+#: src/core/Mcp/Settings.php:278
 msgid "Choose an existing fallback user."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:257
+#: src/core/Mcp/Settings.php:281
 msgid "Choose a valid avatar URL."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:263
+#: src/core/Mcp/Settings.php:287
 msgid "Native settings validation failed."
 msgstr ""
 
-#: src/core/Mcp/Settings.php:290
+#: src/core/Mcp/Settings.php:314
 #: src/modules/author-boxes/author-boxes.php:83
-#: src/modules/author-boxes/author-boxes.php:569
-#: src/modules/author-boxes/author-boxes.php:645
-#: src/modules/author-boxes/author-boxes.php:646
-#: src/modules/author-boxes/author-boxes.php:689
-#: src/modules/multiple-authors/multiple-authors.php:3463
+#: src/modules/author-boxes/author-boxes.php:581
+#: src/modules/author-boxes/author-boxes.php:657
+#: src/modules/author-boxes/author-boxes.php:658
+#: src/modules/author-boxes/author-boxes.php:701
+#: src/modules/multiple-authors/multiple-authors.php:3470
 msgid "Author Boxes"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:291
-#: src/modules/author-list/author-list.php:312
-#: src/modules/author-list/author-list.php:313
-#: src/modules/author-list/author-list.php:389
-#: src/modules/author-list/author-list.php:1283
+#: src/core/Mcp/Settings.php:315
+#: src/modules/author-list/author-list.php:319
+#: src/modules/author-list/author-list.php:320
+#: src/modules/author-list/author-list.php:396
+#: src/modules/author-list/author-list.php:1290
 msgid "Author Lists"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:292
-#: src/modules/author-boxes/author-boxes.php:1554
+#: src/core/Mcp/Settings.php:316
+#: src/modules/author-boxes/author-boxes.php:1566
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:253
 #: src/modules/author-categories/author-categories.php:65
 #: src/modules/author-categories/author-categories.php:269
 #: src/modules/author-categories/author-categories.php:270
-#: src/modules/author-categories/author-categories.php:687
+#: src/modules/author-categories/author-categories.php:697
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:34
-#: src/modules/author-list/author-list.php:750
-#: src/modules/author-list/author-list.php:764
+#: src/modules/author-list/author-list.php:757
+#: src/modules/author-list/author-list.php:771
 msgid "Author Categories"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:293
+#: src/core/Mcp/Settings.php:317
 msgid "Author field definitions"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:294
+#: src/core/Mcp/Settings.php:318
 msgid "Settings, Author Pages and integrations"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:299
+#: src/core/Mcp/Settings.php:323
 msgid "Author profiles"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:300
+#: src/core/Mcp/Settings.php:324
 msgid "Ordered post bylines and per-post Author Box"
 msgstr ""
 
-#: src/core/Mcp/Settings.php:309
+#: src/core/Mcp/Settings.php:333
 msgid "Choose a discovered optional module."
 msgstr ""
 
@@ -1827,9 +1832,9 @@ msgstr ""
 #: src/modules/byline-migration/byline-migration.php:152
 #: src/modules/bylines-migration/bylines-migration.php:154
 #: src/modules/molongui-authorship-migration/molongui-authorship-migration.php:141
-#: src/modules/multiple-authors/multiple-authors.php:4434
-#: src/modules/multiple-authors/multiple-authors.php:4465
-#: src/modules/multiple-authors/multiple-authors.php:4502
+#: src/modules/multiple-authors/multiple-authors.php:4441
+#: src/modules/multiple-authors/multiple-authors.php:4472
+#: src/modules/multiple-authors/multiple-authors.php:4509
 msgid "Please, wait..."
 msgstr ""
 
@@ -1931,12 +1936,12 @@ msgid "Author Category Boxes"
 msgstr ""
 
 #: src/modules/author-boxes/author-boxes.php:211
-#: src/modules/author-boxes/author-boxes.php:1497
-#: src/modules/author-boxes/author-boxes.php:2825
-#: src/modules/author-boxes/author-boxes.php:2836
-#: src/modules/author-list/author-list.php:1356
+#: src/modules/author-boxes/author-boxes.php:1509
+#: src/modules/author-boxes/author-boxes.php:2837
+#: src/modules/author-boxes/author-boxes.php:2848
+#: src/modules/author-list/author-list.php:1363
 #: src/modules/author-list/classes/AuthorListTable.php:157
-#: src/modules/multiple-authors/multiple-authors.php:1975
+#: src/modules/multiple-authors/multiple-authors.php:1982
 msgid "Shortcode"
 msgstr ""
 
@@ -1948,211 +1953,211 @@ msgstr ""
 msgid "Author category box"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:437
+#: src/modules/author-boxes/author-boxes.php:449
 #, php-format
 msgid "%s Author Box setting was not saved because it was changed in another browser or tab. The latest saved value was kept; review the layout and try again."
 msgid_plural "%s Author Box settings were not saved because they were changed in another browser or tab. The latest saved values were kept; review the layout and try again."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:572
+#: src/modules/author-boxes/author-boxes.php:584
 #, php-format
 msgctxt "Author Box post type name"
 msgid "%2$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:573
+#: src/modules/author-boxes/author-boxes.php:585
 #, php-format
 msgctxt "singular author box post type name"
 msgid "%1$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:578
+#: src/modules/author-boxes/author-boxes.php:590
 #: src/modules/author-custom-fields/author-custom-fields.php:172
 #, php-format
 msgid "New %1s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:579
+#: src/modules/author-boxes/author-boxes.php:591
 #: src/modules/author-custom-fields/author-custom-fields.php:173
 #, php-format
 msgid "Add New %1$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:580
+#: src/modules/author-boxes/author-boxes.php:592
 #: src/modules/author-custom-fields/author-custom-fields.php:174
 #, php-format
 msgid "Edit %1$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:581
+#: src/modules/author-boxes/author-boxes.php:593
 #: src/modules/author-custom-fields/author-custom-fields.php:175
 #, php-format
 msgid "New %1$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:582
+#: src/modules/author-boxes/author-boxes.php:594
 #: src/modules/author-custom-fields/author-custom-fields.php:176
 #, php-format
 msgid "%2$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:583
+#: src/modules/author-boxes/author-boxes.php:595
 #: src/modules/author-custom-fields/author-custom-fields.php:177
 #, php-format
 msgid "View %1$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:584
+#: src/modules/author-boxes/author-boxes.php:596
 #: src/modules/author-custom-fields/author-custom-fields.php:178
 #, php-format
 msgid "Search %2$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:585
+#: src/modules/author-boxes/author-boxes.php:597
 #: src/modules/author-custom-fields/author-custom-fields.php:179
 #, php-format
 msgid "No %2$s found"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:586
+#: src/modules/author-boxes/author-boxes.php:598
 #: src/modules/author-custom-fields/author-custom-fields.php:180
 #, php-format
 msgid "No %2$s found in Trash"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:588
+#: src/modules/author-boxes/author-boxes.php:600
 #, php-format
 msgctxt "custom layout post type menu name"
 msgid "%2$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:589
+#: src/modules/author-boxes/author-boxes.php:601
 #: src/modules/author-custom-fields/author-custom-fields.php:183
 #, php-format
 msgid "%1$s Image"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:590
+#: src/modules/author-boxes/author-boxes.php:602
 #: src/modules/author-custom-fields/author-custom-fields.php:184
 #, php-format
 msgid "Set %1$s Image"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:591
+#: src/modules/author-boxes/author-boxes.php:603
 #: src/modules/author-custom-fields/author-custom-fields.php:185
 #, php-format
 msgid "Remove %1$s Image"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:592
+#: src/modules/author-boxes/author-boxes.php:604
 #: src/modules/author-custom-fields/author-custom-fields.php:186
 #, php-format
 msgid "Use as %1$s Image"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:593
+#: src/modules/author-boxes/author-boxes.php:605
 #: src/modules/author-custom-fields/author-custom-fields.php:187
 #, php-format
 msgid "Filter %2$s list"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:594
+#: src/modules/author-boxes/author-boxes.php:606
 #: src/modules/author-custom-fields/author-custom-fields.php:188
 #, php-format
 msgid "%2$s list navigation"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:595
+#: src/modules/author-boxes/author-boxes.php:607
 #: src/modules/author-custom-fields/author-custom-fields.php:189
 #, php-format
 msgid "%2$s list"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:662
-#: src/modules/author-boxes/author-boxes.php:663
+#: src/modules/author-boxes/author-boxes.php:674
+#: src/modules/author-boxes/author-boxes.php:675
 msgid "Author Box updated."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:664
+#: src/modules/author-boxes/author-boxes.php:676
 msgid "Author Box added."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:665
+#: src/modules/author-boxes/author-boxes.php:677
 msgid "Author Box saved."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:666
+#: src/modules/author-boxes/author-boxes.php:678
 msgid "Author Box submitted."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:693
+#: src/modules/author-boxes/author-boxes.php:705
 #, php-format
 msgid "%1$s %2$s updated."
 msgid_plural "%1$s %3$s updated."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:704
+#: src/modules/author-boxes/author-boxes.php:716
 #, php-format
 msgid "%1$s %2$s not updated, somebody is editing it."
 msgid_plural "%1$s %3$s not updated, somebody is editing them."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:715
+#: src/modules/author-boxes/author-boxes.php:727
 #, php-format
 msgid "%1$s %2$s permanently deleted."
 msgid_plural "%1$s %3$s permanently deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:726
+#: src/modules/author-boxes/author-boxes.php:738
 #, php-format
 msgid "%1$s %2$s moved to the Trash."
 msgid_plural "%1$s %3$s moved to the Trash."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:737
+#: src/modules/author-boxes/author-boxes.php:749
 #, php-format
 msgid "%1$s %2$s restored from the Trash."
 msgid_plural "%1$s %3$s restored from the Trash."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/modules/author-boxes/author-boxes.php:804
+#: src/modules/author-boxes/author-boxes.php:816
 msgid "Duplicate"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:837
-#: src/modules/author-boxes/author-boxes.php:842
+#: src/modules/author-boxes/author-boxes.php:849
+#: src/modules/author-boxes/author-boxes.php:854
 msgid "Invalid Author Box."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:854
+#: src/modules/author-boxes/author-boxes.php:866
 msgid "You are not allowed to duplicate this Author Box."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:858
+#: src/modules/author-boxes/author-boxes.php:870
 msgid "You are not allowed to create Author Boxes."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:882
+#: src/modules/author-boxes/author-boxes.php:894
 #, php-format
 msgid "%s (Copy)"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:897
+#: src/modules/author-boxes/author-boxes.php:909
 msgid "Could not duplicate the Author Box."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:939
+#: src/modules/author-boxes/author-boxes.php:951
 msgid "Author Box duplicated."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:972
-#: src/modules/author-boxes/author-boxes.php:1010
+#: src/modules/author-boxes/author-boxes.php:984
+#: src/modules/author-boxes/author-boxes.php:1022
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:100
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:267
 #: src/modules/author-boxes/classes/AuthorBoxesDefault.php:383
@@ -2164,45 +2169,45 @@ msgstr ""
 msgid "View all posts"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1124
+#: src/modules/author-boxes/author-boxes.php:1136
 msgid "Theme"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1447
+#: src/modules/author-boxes/author-boxes.php:1459
 msgid "Author Box Preview"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1464
+#: src/modules/author-boxes/author-boxes.php:1476
 msgid "Author Box Editor"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1481
+#: src/modules/author-boxes/author-boxes.php:1493
 msgid "Layout Slug"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1514
+#: src/modules/author-boxes/author-boxes.php:1526
 #: src/modules/author-custom-fields/author-custom-fields.php:770
 msgid "Banner"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1534
+#: src/modules/author-boxes/author-boxes.php:1546
 msgid "Box Title"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1542
+#: src/modules/author-boxes/author-boxes.php:1554
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:285
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:299
 #: src/modules/multiple-authors/multiple-authors.php:358
-#: src/modules/multiple-authors/multiple-authors.php:439
-#: src/modules/multiple-authors/multiple-authors.php:1289
+#: src/modules/multiple-authors/multiple-authors.php:446
+#: src/modules/multiple-authors/multiple-authors.php:1296
 msgid "Display Name"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1550
+#: src/modules/author-boxes/author-boxes.php:1562
 msgid "View All Posts"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1558
+#: src/modules/author-boxes/author-boxes.php:1570
 #: src/modules/author-custom-fields/author-custom-fields.php:64
 #: src/modules/author-custom-fields/author-custom-fields.php:163
 #: src/modules/author-custom-fields/author-custom-fields.php:221
@@ -2210,249 +2215,249 @@ msgstr ""
 msgid "Author Fields"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1562
+#: src/modules/author-boxes/author-boxes.php:1574
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1691
-#: src/modules/multiple-authors/multiple-authors.php:3466
+#: src/modules/multiple-authors/multiple-authors.php:3473
 msgid "Shortcodes"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1566
+#: src/modules/author-boxes/author-boxes.php:1578
 msgid "Author Recent Posts"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1570
+#: src/modules/author-boxes/author-boxes.php:1582
 msgid "Box Layout"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1574
+#: src/modules/author-boxes/author-boxes.php:1586
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1662
 msgid "Custom CSS"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1578
+#: src/modules/author-boxes/author-boxes.php:1590
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1709
 msgid "Export"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1582
+#: src/modules/author-boxes/author-boxes.php:1594
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1728
 msgid "Import"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1586
+#: src/modules/author-boxes/author-boxes.php:1598
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1746
 msgid "Generate Theme Template"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:1665
+#: src/modules/author-boxes/author-boxes.php:1677
 msgid "Shortcode documentation."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2082
+#: src/modules/author-boxes/author-boxes.php:2094
 msgid "Post preview"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2091
+#: src/modules/author-boxes/author-boxes.php:2103
 msgid "Select Preview Post"
 msgstr ""
 
 #. translators: 1: Profile field label, e.g. Website or Email. 2: Author name.
-#: src/modules/author-boxes/author-boxes.php:2288
+#: src/modules/author-boxes/author-boxes.php:2300
 #, php-format
 msgid "%1$s for %2$s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2293
-#: src/modules/author-boxes/author-boxes.php:2303
+#: src/modules/author-boxes/author-boxes.php:2305
+#: src/modules/author-boxes/author-boxes.php:2315
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2499
+#: src/modules/author-boxes/author-boxes.php:2511
 msgid "No Recent Posts by this Author"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2694
-#: src/modules/author-boxes/author-boxes.php:2775
-#: src/modules/author-boxes/author-boxes.php:3135
+#: src/modules/author-boxes/author-boxes.php:2706
+#: src/modules/author-boxes/author-boxes.php:2787
+#: src/modules/author-boxes/author-boxes.php:3147
 msgid "Pro feature"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2814
+#: src/modules/author-boxes/author-boxes.php:2826
 msgid "After View all posts Row"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2815
+#: src/modules/author-boxes/author-boxes.php:2827
 msgid "After Name Row"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2816
+#: src/modules/author-boxes/author-boxes.php:2828
 msgid "After Biographical Info Row"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2817
+#: src/modules/author-boxes/author-boxes.php:2829
 msgid "After All Authors"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2826
+#: src/modules/author-boxes/author-boxes.php:2838
 msgid "Position"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2827
+#: src/modules/author-boxes/author-boxes.php:2839
 msgid "Action"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2854
-#: src/modules/author-boxes/author-boxes.php:2883
+#: src/modules/author-boxes/author-boxes.php:2866
+#: src/modules/author-boxes/author-boxes.php:2895
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:155
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:388
 msgid "Delete"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2855
+#: src/modules/author-boxes/author-boxes.php:2867
 msgid "Add"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2893
+#: src/modules/author-boxes/author-boxes.php:2905
 #, php-format
 msgid "You can use basic HTML in this field. For example: Read Time %1s."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2897
+#: src/modules/author-boxes/author-boxes.php:2909
 msgid "Export Editor Settings"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2898
+#: src/modules/author-boxes/author-boxes.php:2910
 msgid "You can use this data to export your author box design and import it to a new site."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2908
-#: src/modules/author-boxes/author-boxes.php:2979
+#: src/modules/author-boxes/author-boxes.php:2920
+#: src/modules/author-boxes/author-boxes.php:2991
 msgid "Copy to Clipboard"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2912
-#: src/modules/author-boxes/author-boxes.php:2984
+#: src/modules/author-boxes/author-boxes.php:2924
+#: src/modules/author-boxes/author-boxes.php:2996
 msgid "Copied to Clipboard!"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2917
+#: src/modules/author-boxes/author-boxes.php:2929
 msgid "Import Editor Settings"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2918
+#: src/modules/author-boxes/author-boxes.php:2930
 msgid "Paste the editor data from the \"Export\" tab on another site."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2927
+#: src/modules/author-boxes/author-boxes.php:2939
 msgid "Invalid data"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2927
-#: src/modules/author-boxes/author-boxes.php:2932
+#: src/modules/author-boxes/author-boxes.php:2939
+#: src/modules/author-boxes/author-boxes.php:2944
 msgid "Settings Imported Successfully!"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2928
+#: src/modules/author-boxes/author-boxes.php:2940
 msgid "Import Data"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2937
+#: src/modules/author-boxes/author-boxes.php:2949
 msgid "How to generate and use a theme template file"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2940
+#: src/modules/author-boxes/author-boxes.php:2952
 msgid "Click the \"Generate Template\" button under the text area. Wait for the code to be generated."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2941
+#: src/modules/author-boxes/author-boxes.php:2953
 #, php-format
 msgid "Create an empty php template file with your desired file slug in the %1$s /publishpress-authors/author-boxes/ %2$s folder of your theme. %3$s For example, the file can be located here: %4$s /wp-content/themes/%5$syour-theme-name%6$s/publishpress-authors/author-boxes/my-first-custom-author-template.php %7$s ."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2942
+#: src/modules/author-boxes/author-boxes.php:2954
 msgid "Copy the generated code and paste it inside the newly created file."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2943
+#: src/modules/author-boxes/author-boxes.php:2955
 msgid "Congratulations. Your can now choose your template inside the PublishPress Authors Settings."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2947
+#: src/modules/author-boxes/author-boxes.php:2959
 #, php-format
 msgid "You can read more information on the %s."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2948
+#: src/modules/author-boxes/author-boxes.php:2960
 msgid "documentation page"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2973
+#: src/modules/author-boxes/author-boxes.php:2985
 msgid "Generate Template"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:2987
+#: src/modules/author-boxes/author-boxes.php:2999
 msgid "Template generated successfuly!"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3029
+#: src/modules/author-boxes/author-boxes.php:3041
 msgid "Reorder Fields"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3037
+#: src/modules/author-boxes/author-boxes.php:3049
 msgid "Reorder the fields by dragging them to the correct position and saving your changes."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3051
+#: src/modules/author-boxes/author-boxes.php:3063
 msgid "Save for Current Author Box"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3055
+#: src/modules/author-boxes/author-boxes.php:3067
 msgid "Save for All Author Boxes"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3078
+#: src/modules/author-boxes/author-boxes.php:3090
 #, php-format
 msgid "Select %1s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3079
+#: src/modules/author-boxes/author-boxes.php:3091
 #, php-format
 msgid "Change %1s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3080
+#: src/modules/author-boxes/author-boxes.php:3092
 #, php-format
 msgid "Remove %1s"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3107
+#: src/modules/author-boxes/author-boxes.php:3119
 #, php-format
 msgid "Search %1s Icon"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3319
+#: src/modules/author-boxes/author-boxes.php:3331
 msgid "New Author Categories Box"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3327
+#: src/modules/author-boxes/author-boxes.php:3339
 msgid "PublishPress Authors Pro allows you to unlock the full potential of Author Categories."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3329
+#: src/modules/author-boxes/author-boxes.php:3341
 msgid "You can create Author Boxes where Authors are grouped into their categories."
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3382
+#: src/modules/author-boxes/author-boxes.php:3394
 #: src/modules/elementor-integration/Modules/AuthorsBox/AuthorsBoxWidget.php:59
 msgid "PublishPress Authors Box"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3383
+#: src/modules/author-boxes/author-boxes.php:3395
 #: src/modules/elementor-integration/Modules/AuthorsBox/AuthorsBoxWidget.php:111
 msgid "Select an author box"
 msgstr ""
 
-#: src/modules/author-boxes/author-boxes.php:3430
+#: src/modules/author-boxes/author-boxes.php:3443
 #: src/modules/author-boxes/classes/AuthorBoxesAjax.php:47
 #: src/modules/author-boxes/classes/AuthorBoxesAjax.php:137
 #: src/modules/author-boxes/classes/AuthorBoxesAjax.php:200
@@ -2460,9 +2465,9 @@ msgstr ""
 #: src/modules/author-categories/author-categories.php:405
 #: src/modules/author-categories/author-categories.php:477
 #: src/modules/author-custom-fields/author-custom-fields.php:1093
-#: src/modules/author-list/author-list.php:191
-#: src/modules/author-list/author-list.php:1820
-#: src/modules/multiple-authors/multiple-authors.php:432
+#: src/modules/author-list/author-list.php:198
+#: src/modules/author-list/author-list.php:1827
+#: src/modules/multiple-authors/multiple-authors.php:439
 msgid "You do not have permission to perform this action"
 msgstr ""
 
@@ -2474,7 +2479,7 @@ msgstr ""
 #: src/modules/author-categories/author-categories.php:459
 #: src/modules/author-categories/author-categories.php:467
 #: src/modules/author-custom-fields/author-custom-fields.php:1080
-#: src/modules/author-list/author-list.php:1807
+#: src/modules/author-list/author-list.php:1814
 msgid "An error occured."
 msgstr ""
 
@@ -2840,8 +2845,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:841
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1234
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1457
-#: src/modules/multiple-authors/multiple-authors.php:2251
-#: src/modules/multiple-authors/multiple-authors.php:2280
+#: src/modules/multiple-authors/multiple-authors.php:2258
+#: src/modules/multiple-authors/multiple-authors.php:2287
 msgid "H1"
 msgstr ""
 
@@ -2852,8 +2857,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:842
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1235
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1458
-#: src/modules/multiple-authors/multiple-authors.php:2252
-#: src/modules/multiple-authors/multiple-authors.php:2281
+#: src/modules/multiple-authors/multiple-authors.php:2259
+#: src/modules/multiple-authors/multiple-authors.php:2288
 msgid "H2"
 msgstr ""
 
@@ -2864,8 +2869,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:843
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1236
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1459
-#: src/modules/multiple-authors/multiple-authors.php:2253
-#: src/modules/multiple-authors/multiple-authors.php:2282
+#: src/modules/multiple-authors/multiple-authors.php:2260
+#: src/modules/multiple-authors/multiple-authors.php:2289
 msgid "H3"
 msgstr ""
 
@@ -2876,8 +2881,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:844
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1237
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1460
-#: src/modules/multiple-authors/multiple-authors.php:2254
-#: src/modules/multiple-authors/multiple-authors.php:2283
+#: src/modules/multiple-authors/multiple-authors.php:2261
+#: src/modules/multiple-authors/multiple-authors.php:2290
 msgid "H4"
 msgstr ""
 
@@ -2888,8 +2893,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:845
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1238
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1461
-#: src/modules/multiple-authors/multiple-authors.php:2255
-#: src/modules/multiple-authors/multiple-authors.php:2284
+#: src/modules/multiple-authors/multiple-authors.php:2262
+#: src/modules/multiple-authors/multiple-authors.php:2291
 msgid "H5"
 msgstr ""
 
@@ -2900,8 +2905,8 @@ msgstr ""
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:846
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1239
 #: src/modules/author-boxes/classes/AuthorBoxesEditorFields.php:1462
-#: src/modules/multiple-authors/multiple-authors.php:2256
-#: src/modules/multiple-authors/multiple-authors.php:2285
+#: src/modules/multiple-authors/multiple-authors.php:2263
+#: src/modules/multiple-authors/multiple-authors.php:2292
 msgid "H6"
 msgstr ""
 
@@ -3821,7 +3826,7 @@ msgid "Add support for author categories."
 msgstr ""
 
 #: src/modules/author-categories/author-categories.php:288
-#: src/modules/author-list/author-list.php:333
+#: src/modules/author-list/author-list.php:340
 msgid "Number of items per page"
 msgstr ""
 
@@ -3866,94 +3871,94 @@ msgstr ""
 msgid "Category order updated."
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:704
+#: src/modules/author-categories/author-categories.php:714
 msgid "Search Author Categories"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:711
+#: src/modules/author-categories/author-categories.php:721
 msgid "Add Author Category"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:714
+#: src/modules/author-categories/author-categories.php:724
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:476
 msgid "Singular Name"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:716
+#: src/modules/author-categories/author-categories.php:726
 msgid "Enter the Author Category name when it's a single author"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:719
+#: src/modules/author-categories/author-categories.php:729
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:102
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:481
 msgid "Plural Name"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:721
+#: src/modules/author-categories/author-categories.php:731
 msgid "Enter the Author Category name when there are more than 1 author"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:724
+#: src/modules/author-categories/author-categories.php:734
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:486
 #: src/modules/author-custom-fields/author-custom-fields.php:418
 msgid "Schema Property"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:727
+#: src/modules/author-categories/author-categories.php:737
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:489
 #, php-format
 msgid "Example: when this value is set to reviewedBy, all users in this category will be added to post's reviewedBy property. You can read more %1$s in this guide.%2$s"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:739
+#: src/modules/author-categories/author-categories.php:749
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:103
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:499
 msgid "Post Types"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:750
+#: src/modules/author-categories/author-categories.php:760
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:507
 msgid "Select Post Type..."
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:783
+#: src/modules/author-categories/author-categories.php:793
 msgid "Select which post types this category applies to. Leave empty for all post types."
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:788
+#: src/modules/author-categories/author-categories.php:798
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:105
 #: src/modules/author-categories/classes/AuthorCategoriesTable.php:544
 msgid "Enable Category"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:792
+#: src/modules/author-categories/author-categories.php:802
 msgid "Add New Author Category"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:833
-#: src/modules/author-categories/author-categories.php:835
+#: src/modules/author-categories/author-categories.php:843
+#: src/modules/author-categories/author-categories.php:845
 msgid "Coauthor"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:834
+#: src/modules/author-categories/author-categories.php:844
 msgid "Coauthors"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:842
-#: src/modules/author-categories/author-categories.php:844
+#: src/modules/author-categories/author-categories.php:852
+#: src/modules/author-categories/author-categories.php:854
 msgid "Reviewer"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:843
+#: src/modules/author-categories/author-categories.php:853
 msgid "Reviewers"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:851
-#: src/modules/author-categories/author-categories.php:853
+#: src/modules/author-categories/author-categories.php:861
+#: src/modules/author-categories/author-categories.php:863
 msgid "Editor"
 msgstr ""
 
-#: src/modules/author-categories/author-categories.php:852
+#: src/modules/author-categories/author-categories.php:862
 msgid "Editors"
 msgstr ""
 
@@ -4221,7 +4226,7 @@ msgid "Please enter the full URL to your TikTok profile."
 msgstr ""
 
 #: src/modules/author-list/author-list.php:73
-#: src/modules/author-list/author-list.php:1231
+#: src/modules/author-list/author-list.php:1238
 msgid "Author List"
 msgstr ""
 
@@ -4240,244 +4245,244 @@ msgstr ""
 msgid "Select an author list"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:205
+#: src/modules/author-list/author-list.php:212
 #, php-format
 msgid "Author List #%s"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:355
+#: src/modules/author-list/author-list.php:362
 msgid "Settings updated successfully."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:359
+#: src/modules/author-list/author-list.php:366
 msgid "Author List deleted successfully."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:363
+#: src/modules/author-list/author-list.php:370
 msgid "Author List restored from the Trash."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:367
+#: src/modules/author-list/author-list.php:374
 msgid "Author List moved to the Trash."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:395
+#: src/modules/author-list/author-list.php:402
 msgid "Add New"
 msgstr ""
 
 #. translators: %s: search keywords
-#: src/modules/author-list/author-list.php:400
+#: src/modules/author-list/author-list.php:407
 #, php-format
 msgid "Search results for &#8220;%s&#8221;"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:409
+#: src/modules/author-list/author-list.php:416
 msgid "Search Author Lists"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:428
-#: src/modules/author-list/author-list.php:870
+#: src/modules/author-list/author-list.php:435
+#: src/modules/author-list/author-list.php:877
 msgid "Preview"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:436
+#: src/modules/author-list/author-list.php:443
 msgid "Fields"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:440
+#: src/modules/author-list/author-list.php:447
 msgid "Users"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:444
+#: src/modules/author-list/author-list.php:451
 msgid "Options"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:473
+#: src/modules/author-list/author-list.php:480
 msgid "Post Count"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:652
+#: src/modules/author-list/author-list.php:659
 msgid "The original size of the uploaded image"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:653
+#: src/modules/author-list/author-list.php:660
 msgid "Large-sized image (1024px by 1024px)"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:654
+#: src/modules/author-list/author-list.php:661
 msgid "Medium-large image (768px)"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:655
+#: src/modules/author-list/author-list.php:662
 msgid "Medium-sized image (300px by 300px)"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:656
+#: src/modules/author-list/author-list.php:663
 msgid "Small-sized image (150px by 150px)"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:696
+#: src/modules/author-list/author-list.php:703
 msgid "Columns"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:697
+#: src/modules/author-list/author-list.php:704
 msgid "Choose how many columns to use for grid-style Author Lists."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:706
+#: src/modules/author-list/author-list.php:713
 msgid "Group By"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:717
+#: src/modules/author-list/author-list.php:724
 msgid "Featured Image Size"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:730
+#: src/modules/author-list/author-list.php:737
 msgid "Display Fields"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:731
+#: src/modules/author-list/author-list.php:738
 msgid "Choose which author profile fields to show. This applies to Authors Grid and Authors Table layouts only."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:735
+#: src/modules/author-list/author-list.php:742
 msgid "Select fields"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:743
+#: src/modules/author-list/author-list.php:750
 msgid "Show Authors"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:744
+#: src/modules/author-list/author-list.php:751
 msgid "Select an option to limit the results to selected user roles, author types, specific authors or author Categories."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:747
-#: src/modules/author-list/author-list.php:761
+#: src/modules/author-list/author-list.php:754
+#: src/modules/author-list/author-list.php:768
 msgid "Roles"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:757
+#: src/modules/author-list/author-list.php:764
 msgid "Exclude Authors"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:758
+#: src/modules/author-list/author-list.php:765
 msgid "Select an option to exclude selected user roles, author types, specific authors or author Categories from Author list."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:774
+#: src/modules/author-list/author-list.php:781
 msgid "Authors Per Page"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:775
+#: src/modules/author-list/author-list.php:782
 msgid "You can set the number of authors to show per page."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:785
+#: src/modules/author-list/author-list.php:792
 msgid "Show Empty"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:786
+#: src/modules/author-list/author-list.php:793
 msgid "Enable this option to show all authors, including those without any posts. Disable this option to show only authors who are assigned to posts."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:794
+#: src/modules/author-list/author-list.php:801
 msgid "Configure Author List Options"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:795
+#: src/modules/author-list/author-list.php:802
 msgid "Authors Pro allows you to add extra features to the Authors List. These features include pagination, choose the order of authors, and much more."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:800
+#: src/modules/author-list/author-list.php:807
 msgid "Order By"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:828
+#: src/modules/author-list/author-list.php:835
 msgid "Last Article Date"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:829
+#: src/modules/author-list/author-list.php:836
 msgid "You can limit the author list to users with a published post within a specific time. This option accepts date values such as 1 week ago, 1 month ago, 6 months ago, 1 year ago etc."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:841
+#: src/modules/author-list/author-list.php:848
 msgid "Show Search Box"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:850
+#: src/modules/author-list/author-list.php:857
 msgid "Add Search Box to Author Lists"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:851
+#: src/modules/author-list/author-list.php:858
 msgid "Author Pro allows you to add a search box to the Authors List. You can also show a dropdown menu that allows users to search on specific author fields."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:856
+#: src/modules/author-list/author-list.php:863
 msgid "Search Field Dropdown"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:857
+#: src/modules/author-list/author-list.php:864
 msgid "You can also show a dropdown menu that allows users to search on specific author fields."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:918
+#: src/modules/author-list/author-list.php:925
 msgid "Author Recent List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:968
+#: src/modules/author-list/author-list.php:975
 msgid "Author Index List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1019
+#: src/modules/author-list/author-list.php:1026
 msgid "Author Grid List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1075
+#: src/modules/author-list/author-list.php:1082
 msgid "Author Table List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1268
+#: src/modules/author-list/author-list.php:1275
 msgid "Edit Author List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1268
+#: src/modules/author-list/author-list.php:1275
 msgid "Add Author List"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1339
 #: src/modules/author-list/author-list.php:1346
+#: src/modules/author-list/author-list.php:1353
 msgid "Save Changes"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1362
+#: src/modules/author-list/author-list.php:1369
 msgid "Dynamic Shortcode"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1364
+#: src/modules/author-list/author-list.php:1371
 msgid "Static Shortcode"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1599
-#: src/modules/author-list/author-list.php:1626
-#: src/modules/multiple-authors/multiple-authors.php:2064
+#: src/modules/author-list/author-list.php:1606
+#: src/modules/author-list/author-list.php:1633
+#: src/modules/multiple-authors/multiple-authors.php:2071
 msgid "Select some options"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1647
-#: src/modules/author-list/author-list.php:1757
+#: src/modules/author-list/author-list.php:1654
+#: src/modules/author-list/author-list.php:1764
 msgid "Select Users"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1674
+#: src/modules/author-list/author-list.php:1681
 msgid "Select Author Category"
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1722
+#: src/modules/author-list/author-list.php:1729
 msgid "This is a quick preview of this Author List. Test on frontend pages to see exactly how it looks with your theme."
 msgstr ""
 
-#: src/modules/author-list/author-list.php:1826
+#: src/modules/author-list/author-list.php:1833
 msgid "Invalid form"
 msgstr ""
 
@@ -4567,7 +4572,7 @@ msgstr ""
 #: src/modules/author-pages/author-pages.php:60
 #: src/modules/author-pages/author-pages.php:106
 #: src/modules/author-pages/author-pages.php:107
-#: src/modules/multiple-authors/multiple-authors.php:3465
+#: src/modules/multiple-authors/multiple-authors.php:3472
 msgid "Author Pages"
 msgstr ""
 
@@ -4596,14 +4601,14 @@ msgstr ""
 #: src/modules/byline-migration/byline-migration.php:149
 #: src/modules/bylines-migration/bylines-migration.php:151
 #: src/modules/molongui-authorship-migration/molongui-authorship-migration.php:138
-#: src/modules/multiple-authors/multiple-authors.php:4499
+#: src/modules/multiple-authors/multiple-authors.php:4506
 msgid "Collecting data for the migration..."
 msgstr ""
 
 #: src/modules/byline-migration/byline-migration.php:150
 #: src/modules/bylines-migration/bylines-migration.php:152
 #: src/modules/molongui-authorship-migration/molongui-authorship-migration.php:139
-#: src/modules/multiple-authors/multiple-authors.php:4500
+#: src/modules/multiple-authors/multiple-authors.php:4507
 #: src/modules/multiple-authors/assets/js/Components/DataMigrationBox.jsx:54
 #: src/modules/multiple-authors/assets/js/Components/DataMigrationBox.jsx:136
 #: src/modules/multiple-authors/assets/js/Components/DataMigrationBox.jsx:167
@@ -4616,7 +4621,7 @@ msgstr ""
 
 #: src/modules/byline-migration/byline-migration.php:153
 #: src/modules/bylines-migration/bylines-migration.php:155
-#: src/modules/multiple-authors/multiple-authors.php:4503
+#: src/modules/multiple-authors/multiple-authors.php:4510
 msgid "Copying authors' data..."
 msgstr ""
 
@@ -4708,7 +4713,7 @@ msgid "Add compatibility with the Elementor and Elementor Pro page builder"
 msgstr ""
 
 #: src/modules/elementor-integration/Modules/AuthorsBox/AuthorsBoxWidget.php:104
-#: src/modules/multiple-authors/multiple-authors.php:1623
+#: src/modules/multiple-authors/multiple-authors.php:1630
 msgid "Authors Box"
 msgstr ""
 
@@ -4835,8 +4840,8 @@ msgid "Please click here to migrate to PublishPress Authors"
 msgstr ""
 
 #: src/modules/molongui-authorship-migration/molongui-authorship-migration.php:197
-#: src/modules/multiple-authors/multiple-authors.php:5202
-#: src/modules/multiple-authors/multiple-authors.php:5293
+#: src/modules/multiple-authors/multiple-authors.php:5209
+#: src/modules/multiple-authors/multiple-authors.php:5300
 msgid "Dismiss"
 msgstr ""
 
@@ -4888,785 +4893,785 @@ msgstr ""
 msgid "Optional. Comma-separated author category slugs."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:486
-#: src/modules/multiple-authors/multiple-authors.php:487
+#: src/modules/multiple-authors/multiple-authors.php:493
+#: src/modules/multiple-authors/multiple-authors.php:494
 msgid "Author Profile"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:541
+#: src/modules/multiple-authors/multiple-authors.php:548
 #: src/modules/settings/settings.php:109
 msgid "Settings"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:734
+#: src/modules/multiple-authors/multiple-authors.php:741
 msgid "Enable PublishPress Authors for these post types:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:742
+#: src/modules/multiple-authors/multiple-authors.php:749
 msgid "Post types to display on the author's profile page:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:750
+#: src/modules/multiple-authors/multiple-authors.php:757
 msgid "Roles available for Author Profiles:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:762
+#: src/modules/multiple-authors/multiple-authors.php:769
 msgid "Automatically create author profiles:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:774
+#: src/modules/multiple-authors/multiple-authors.php:781
 msgid "Show username in the search field:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:785
+#: src/modules/multiple-authors/multiple-authors.php:792
 msgid "Default author for new posts:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:797
+#: src/modules/multiple-authors/multiple-authors.php:804
 msgid "Fallback user for Guest Authors:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:809
+#: src/modules/multiple-authors/multiple-authors.php:816
 msgid "Remove single author map restriction:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:833
+#: src/modules/multiple-authors/multiple-authors.php:840
 msgid "Show above the content:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:841
+#: src/modules/multiple-authors/multiple-authors.php:848
 msgid "Show below the content:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:849
+#: src/modules/multiple-authors/multiple-authors.php:856
 msgid "Show Author Box selection:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:857
+#: src/modules/multiple-authors/multiple-authors.php:864
 msgid "Disable the \"Authors\" box when using \"Quick Edit\":"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:865
+#: src/modules/multiple-authors/multiple-authors.php:872
 msgid "Default Layout:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:874
+#: src/modules/multiple-authors/multiple-authors.php:881
 msgid "Title for the author box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:882
+#: src/modules/multiple-authors/multiple-authors.php:889
 msgid "Color scheme:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:891
+#: src/modules/multiple-authors/multiple-authors.php:898
 msgid "Show email link:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:899
+#: src/modules/multiple-authors/multiple-authors.php:906
 msgid "Show site link:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:907
+#: src/modules/multiple-authors/multiple-authors.php:914
 msgid "Font Awesome icons:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:926
+#: src/modules/multiple-authors/multiple-authors.php:933
 msgid "Enable author pages:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:937
+#: src/modules/multiple-authors/multiple-authors.php:944
 msgid "Author pages posts limit:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:949
+#: src/modules/multiple-authors/multiple-authors.php:956
 msgid "Author pages layout:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:961
+#: src/modules/multiple-authors/multiple-authors.php:968
 msgid "Grid layout column:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:973
+#: src/modules/multiple-authors/multiple-authors.php:980
 msgid "Show author bio:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:984
+#: src/modules/multiple-authors/multiple-authors.php:991
 msgid "Author bio layout:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:993
+#: src/modules/multiple-authors/multiple-authors.php:1000
 msgid "Show author page title:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1004
+#: src/modules/multiple-authors/multiple-authors.php:1011
 msgid "Author pages excerpt ellipsis:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1016
+#: src/modules/multiple-authors/multiple-authors.php:1023
 msgid "Author pages title header:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1025
+#: src/modules/multiple-authors/multiple-authors.php:1032
 msgid "Author post title header:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1034
+#: src/modules/multiple-authors/multiple-authors.php:1041
 msgid "Show featured image:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1045
+#: src/modules/multiple-authors/multiple-authors.php:1052
 msgid "Link featured image to post:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1056
+#: src/modules/multiple-authors/multiple-authors.php:1063
 msgid "Featured image custom width:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1068
+#: src/modules/multiple-authors/multiple-authors.php:1075
 msgid "Featured image custom height:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1080
+#: src/modules/multiple-authors/multiple-authors.php:1087
 msgid "Show excerpt:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1091
+#: src/modules/multiple-authors/multiple-authors.php:1098
 msgid "Show authors:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1102
+#: src/modules/multiple-authors/multiple-authors.php:1109
 msgid "Show post date:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1113
+#: src/modules/multiple-authors/multiple-authors.php:1120
 msgid "Show comment counts:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1124
+#: src/modules/multiple-authors/multiple-authors.php:1131
 msgid "Show category:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1135
+#: src/modules/multiple-authors/multiple-authors.php:1142
 msgid "Show tags:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1146
+#: src/modules/multiple-authors/multiple-authors.php:1153
 msgid "Show read more link:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1157
+#: src/modules/multiple-authors/multiple-authors.php:1164
 msgid "Hide empty posts message:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1245
+#: src/modules/multiple-authors/multiple-authors.php:1252
 msgid "Enable Guest Author With No User Account"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1256
+#: src/modules/multiple-authors/multiple-authors.php:1263
 msgid "Enable Guest Author With User Account"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1267
+#: src/modules/multiple-authors/multiple-authors.php:1274
 msgid "Allow users to opt out of Author Boxes"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1278
+#: src/modules/multiple-authors/multiple-authors.php:1285
 msgid "Allow authors in multiple categories:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1312
+#: src/modules/multiple-authors/multiple-authors.php:1319
 msgid "Allow administrators to edit administrator author profiles:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1323
+#: src/modules/multiple-authors/multiple-authors.php:1330
 msgid "Boxed legacy layout Author Box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1332
+#: src/modules/multiple-authors/multiple-authors.php:1339
 msgid "Centered legacy layout Author Box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1341
+#: src/modules/multiple-authors/multiple-authors.php:1348
 msgid "Inline legacy layout Author Box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1350
+#: src/modules/multiple-authors/multiple-authors.php:1357
 msgid "Inline avatar legacy layout Author Box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1359
+#: src/modules/multiple-authors/multiple-authors.php:1366
 msgid "Simple list legacy layout Author Box:"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1460
+#: src/modules/multiple-authors/multiple-authors.php:1467
 #: src/modules/settings/settings.php:279
 #, php-format
 msgid "Disabled because add_post_type_support('%1$s', '%2$s') is included in a loaded file."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1479
+#: src/modules/multiple-authors/multiple-authors.php:1486
 msgid "This will display the authors box at the top of the content."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1500
+#: src/modules/multiple-authors/multiple-authors.php:1507
 msgid "This will display the authors box at the end of the content."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1521
+#: src/modules/multiple-authors/multiple-authors.php:1528
 msgid "Allow users to choose which Author Box is used on each post."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1541
+#: src/modules/multiple-authors/multiple-authors.php:1548
 msgid "Allow users with the \"manage_options\" capability to edit author profiles linked to administrator accounts. By default, editing administrator author profiles is blocked for security reasons."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1566
+#: src/modules/multiple-authors/multiple-authors.php:1573
 msgid "Single"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1573
+#: src/modules/multiple-authors/multiple-authors.php:1580
 msgid "Plural"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1624
+#: src/modules/multiple-authors/multiple-authors.php:1631
 msgid "With this shortcode you can display the author box in any part of the content. "
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1632
+#: src/modules/multiple-authors/multiple-authors.php:1639
 #, php-format
 msgid "You can specify layout by using author boxes layout slug. You can see full details of each layout option %1$s in this guide %2$s."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1643
+#: src/modules/multiple-authors/multiple-authors.php:1650
 #, php-format
 msgid "You can also decide whether or not to show the main title, using %1$s or %2$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1653
-#: src/modules/multiple-authors/multiple-authors.php:1737
+#: src/modules/multiple-authors/multiple-authors.php:1660
+#: src/modules/multiple-authors/multiple-authors.php:1744
 msgid "You can load the authors for a specific post, even if you are not in that post currently. For example, this shortcode will load the authors for the post with the ID of 32."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1660
+#: src/modules/multiple-authors/multiple-authors.php:1667
 msgid "You can load the authors for a specific user by providing the user id. For example, this shortcode will load the author with user id of 32"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1667
+#: src/modules/multiple-authors/multiple-authors.php:1674
 msgid "You can load the authors for a specific author by providing the author term id for both guest and user author. For example, this shortcode will load the author with term id of 32"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1675
+#: src/modules/multiple-authors/multiple-authors.php:1682
 #, php-format
 msgid "If you are having problems showing PublishPress Authors on author profile pages, you can use this shortcode below. The argument %s forces the plugin to retrieve the Author from the profile page and not any other posts on the same screen."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1685
+#: src/modules/multiple-authors/multiple-authors.php:1692
 #, php-format
 msgid "There is one final option to mention. This is mostly useful if you're using a theme or page builder to customize the Author profile pages you find at URLs such as /author/username/. You can use the following shortcode on the authors page to display the profile of the current author. You just need to add the parameter %s."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1694
+#: src/modules/multiple-authors/multiple-authors.php:1701
 msgid "You can load the authors belonging to a specific author categories by providing the category slug or slugs separated by comma for more than one category."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1704
+#: src/modules/multiple-authors/multiple-authors.php:1711
 msgid "Authors Data"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1705
+#: src/modules/multiple-authors/multiple-authors.php:1712
 msgid "With this shortcode you can display the author names or any profile field in any part of the content."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1713
+#: src/modules/multiple-authors/multiple-authors.php:1720
 #, php-format
 msgid "The authors data shortcode accepts field parameter such as: %1$s %2$s %3$s %4$s %5$s %6$s %7$s. You can see full details and parameters %8$s in this guide %9$s."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1730
+#: src/modules/multiple-authors/multiple-authors.php:1737
 msgid "You can also specify the separator to be used for mulitple authors data."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1744
+#: src/modules/multiple-authors/multiple-authors.php:1751
 msgid "You can retrieve a specific author by providing the author's term ID. For example, this shortcode will load the author with the term ID of 102."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1752
+#: src/modules/multiple-authors/multiple-authors.php:1759
 #, php-format
 msgid "You can also decide to return an array list of authors by using user_objects=\"true\" which will return all the authors object data as an array. You can check full details and sample usage %2$s in this guide%3$s."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1763
+#: src/modules/multiple-authors/multiple-authors.php:1770
 msgid "You can retrieve authors belonging to a specific Author Category by providing the category slug or slugs. Separate multiple slugs with a comma."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1774
+#: src/modules/multiple-authors/multiple-authors.php:1781
 msgid "With this shortcode, you can show all the authors together in a single display."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1782
+#: src/modules/multiple-authors/multiple-authors.php:1789
 #, php-format
 msgid "You can specify layout by using author boxes layout slug. You can see full details of each layout option %1$s in this guide %2$s. %3$s %4$s This shortcode also provides four custom layouts: %5$s %6$s %7$s %8$s."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1799
+#: src/modules/multiple-authors/multiple-authors.php:1806
 #, php-format
 msgid "You can define the number of layout columns by using %1$s to show authors in 2 column."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1809
+#: src/modules/multiple-authors/multiple-authors.php:1816
 #, php-format
 msgid "You can show authors in a card grid by using %1$s, choose the number of grid columns with %2$s, and choose author fields with %3$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1821
+#: src/modules/multiple-authors/multiple-authors.php:1828
 #, php-format
 msgid "You can show authors in a table by using %1$s and choose author fields with %2$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1832
+#: src/modules/multiple-authors/multiple-authors.php:1839
 #, php-format
 msgid "You can choose the number of authors per page using %1$s . %2$s Pagination will be automatically added if required."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1843
+#: src/modules/multiple-authors/multiple-authors.php:1850
 #, php-format
 msgid "You can limit the result to only authors who are assigned to posts by using %1$s . %2$s Alternatively, use %3$s to show all authors, including those without any posts."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1855
+#: src/modules/multiple-authors/multiple-authors.php:1862
 #, php-format
 msgid "You can limit the result to only guest authors by using %1$s . %2$s Alternatively, %3$s will show only authors with a WordPress account."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1867
+#: src/modules/multiple-authors/multiple-authors.php:1874
 #, php-format
 msgid "If you are using the authors_recent layout, you can define the number of columns by using %1$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1877
+#: src/modules/multiple-authors/multiple-authors.php:1884
 #, php-format
 msgid "For authors_index layout, you can group user by profile field by using %1$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1887
+#: src/modules/multiple-authors/multiple-authors.php:1894
 #, php-format
 msgid "To order the results based on post count, use %1$s . To order the results by name, use %2$s . Alternatively, you can order by profile fields like %3$s, %4$s etc"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1900
+#: src/modules/multiple-authors/multiple-authors.php:1907
 #, php-format
 msgid "To further customize the order of results, use %1$s or %2$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1911
+#: src/modules/multiple-authors/multiple-authors.php:1918
 #, php-format
 msgid "To display a search box for authors, use %1$s ."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1921
+#: src/modules/multiple-authors/multiple-authors.php:1928
 #, php-format
 msgid "You can also show a dropdown menu that allows users to search on specific author fields. You can add fields to the dropdown using %1$s . This requires the search box to be active."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1931
+#: src/modules/multiple-authors/multiple-authors.php:1938
 #, php-format
 msgid "You can limit the author list to users with a published post within a specific period using %1$s . This accept english date value like 1 week ago, 1 month ago, 6 months ago, 1 year ago etc."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1979
+#: src/modules/multiple-authors/multiple-authors.php:1986
 msgid "Copy shortcode to clipboard"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1980
+#: src/modules/multiple-authors/multiple-authors.php:1987
 msgid "Copied!"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:1981
-#: src/modules/multiple-authors/multiple-authors.php:1982
+#: src/modules/multiple-authors/multiple-authors.php:1988
+#: src/modules/multiple-authors/multiple-authors.php:1989
 msgid "Click To Copy!"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2038
+#: src/modules/multiple-authors/multiple-authors.php:2045
 msgid "Select roles"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2049
+#: src/modules/multiple-authors/multiple-authors.php:2056
 msgid "Choose which WordPress user roles can be selected using the \"Registered Author With User Account\" option for author profiles."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2075
+#: src/modules/multiple-authors/multiple-authors.php:2082
 msgid "Author profiles can be mapped to WordPress user accounts. This option allows you to automatically create author profiles when users are created in these roles. You can also do this for existing users by clicking the \"Create PublishPress Authors Profiles for all users in a role\" button in the Maintenance tab."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2095
+#: src/modules/multiple-authors/multiple-authors.php:2102
 msgid "If the Author is mapped to a WordPress user, this will display the authors' \"Display name\" and their \"Username\". The default is to show only the \"Display name\". Showing the \"Username\" is useful if you have several authors with similar names."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2118
+#: src/modules/multiple-authors/multiple-authors.php:2125
 msgid "Allow authors to be created without a real user account."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2141
+#: src/modules/multiple-authors/multiple-authors.php:2148
 msgid "Show a profile checkbox allowing Authors to be excluded from Author Boxes."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2164
+#: src/modules/multiple-authors/multiple-authors.php:2171
 msgid "Allow authors to be created without a connected user account."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2188
+#: src/modules/multiple-authors/multiple-authors.php:2195
 msgid "If enabled, PublishPress Authors will replace the default WordPress author pages."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2193
+#: src/modules/multiple-authors/multiple-authors.php:2200
 msgid "Please note this feature will not work for all themes."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2193
-#: src/modules/multiple-authors/multiple-authors.php:3048
+#: src/modules/multiple-authors/multiple-authors.php:2200
+#: src/modules/multiple-authors/multiple-authors.php:3055
 msgid "Click here for more details."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2206
+#: src/modules/multiple-authors/multiple-authors.php:2213
 msgid "View sample Author Page"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2374
+#: src/modules/multiple-authors/multiple-authors.php:2381
 msgid "Allow User to Choose"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2375
+#: src/modules/multiple-authors/multiple-authors.php:2382
 msgid "First Name Last Name"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2376
+#: src/modules/multiple-authors/multiple-authors.php:2383
 msgid "Last Name First Name"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2445
+#: src/modules/multiple-authors/multiple-authors.php:2452
 msgid "Describe the default avatar. Leave blank to use its Media Library alternative text."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2465
+#: src/modules/multiple-authors/multiple-authors.php:2472
 msgid "This image is decorative"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2471
+#: src/modules/multiple-authors/multiple-authors.php:2478
 msgid "This avatar will be used if no custom avatar is uploaded for an author profile."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2493
+#: src/modules/multiple-authors/multiple-authors.php:2500
 msgid "This will display the author bio."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2549
-#: src/modules/multiple-authors/multiple-authors.php:2585
-#: src/modules/multiple-authors/multiple-authors.php:2621
-#: src/modules/multiple-authors/multiple-authors.php:2657
-#: src/modules/multiple-authors/multiple-authors.php:2693
+#: src/modules/multiple-authors/multiple-authors.php:2556
+#: src/modules/multiple-authors/multiple-authors.php:2592
+#: src/modules/multiple-authors/multiple-authors.php:2628
+#: src/modules/multiple-authors/multiple-authors.php:2664
+#: src/modules/multiple-authors/multiple-authors.php:2700
 msgid "Select option"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2560
-#: src/modules/multiple-authors/multiple-authors.php:2596
-#: src/modules/multiple-authors/multiple-authors.php:2632
-#: src/modules/multiple-authors/multiple-authors.php:2668
-#: src/modules/multiple-authors/multiple-authors.php:2704
+#: src/modules/multiple-authors/multiple-authors.php:2567
+#: src/modules/multiple-authors/multiple-authors.php:2603
+#: src/modules/multiple-authors/multiple-authors.php:2639
+#: src/modules/multiple-authors/multiple-authors.php:2675
+#: src/modules/multiple-authors/multiple-authors.php:2711
 #, php-format
 msgid "This is useful if you use legacy shortcode %s"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2724
+#: src/modules/multiple-authors/multiple-authors.php:2731
 msgid "This will display the featured image."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2748
+#: src/modules/multiple-authors/multiple-authors.php:2755
 msgid "This will make the featured image clickable and link to the post."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2772
+#: src/modules/multiple-authors/multiple-authors.php:2779
 msgid "This will display author page title."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2796
+#: src/modules/multiple-authors/multiple-authors.php:2803
 msgid "This will display the excerpt."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2820
+#: src/modules/multiple-authors/multiple-authors.php:2827
 msgid "This will allows you map a WordPress user to more than one author. Don't use this feature unless requested to do so by the PublishPress team. This plugin works better when authors and users are paired one-to-one."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2843
+#: src/modules/multiple-authors/multiple-authors.php:2850
 msgid "Allow the same author to be assigned to more than one Author Category on a single post."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2867
+#: src/modules/multiple-authors/multiple-authors.php:2874
 msgid "This will display the authors."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2891
+#: src/modules/multiple-authors/multiple-authors.php:2898
 msgid "This will display the published date."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2915
+#: src/modules/multiple-authors/multiple-authors.php:2922
 msgid "This will display the comment count."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2939
+#: src/modules/multiple-authors/multiple-authors.php:2946
 msgid "This will display the categories."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2963
+#: src/modules/multiple-authors/multiple-authors.php:2970
 msgid "This will display the tags."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:2987
+#: src/modules/multiple-authors/multiple-authors.php:2994
 msgid "This will display the read more link."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3010
+#: src/modules/multiple-authors/multiple-authors.php:3017
 msgid "This will hide the \"Post not found for the author\" text when an author has no posts."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3046
+#: src/modules/multiple-authors/multiple-authors.php:3053
 msgid "This setting may be disabled for users who can not edit others posts."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3069
+#: src/modules/multiple-authors/multiple-authors.php:3076
 msgid "Search for a fallback author"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3080
+#: src/modules/multiple-authors/multiple-authors.php:3087
 msgid "If you only have Guest Authors selected for a post, this user may be used as a fallback. WordPress sometimes requires a WordPress user to be assigned to each post. This user will not be visible on the front of your site."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3098
+#: src/modules/multiple-authors/multiple-authors.php:3105
 msgid "This will display the authors email in the author box."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3118
+#: src/modules/multiple-authors/multiple-authors.php:3125
 msgid "This will display the authors site in the author box."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3138
+#: src/modules/multiple-authors/multiple-authors.php:3145
 msgid "This will load Font Awesome icons for use in Author Boxes."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3156
+#: src/modules/multiple-authors/multiple-authors.php:3163
 msgid "This will remove the Authors Box in \"Quick Edit\"."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3175
+#: src/modules/multiple-authors/multiple-authors.php:3182
 msgid "Create PublishPress Authors Profiles for all post authors"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3176
+#: src/modules/multiple-authors/multiple-authors.php:3183
 msgid "If a WordPress user is the author of a post, but does not have a PublishPress Authors profile, this will automatically create a profile for them."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3176
-#: src/modules/multiple-authors/multiple-authors.php:3182
-#: src/modules/multiple-authors/multiple-authors.php:3188
+#: src/modules/multiple-authors/multiple-authors.php:3183
+#: src/modules/multiple-authors/multiple-authors.php:3189
 #: src/modules/multiple-authors/multiple-authors.php:3195
+#: src/modules/multiple-authors/multiple-authors.php:3202
 msgid "Click here for documentation"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3177
+#: src/modules/multiple-authors/multiple-authors.php:3184
 msgid "Create missing PublishPress Authors profiles"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3181
+#: src/modules/multiple-authors/multiple-authors.php:3188
 msgid "Create PublishPress Authors Profiles for all users in a role"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3182
+#: src/modules/multiple-authors/multiple-authors.php:3189
 msgid "This will find all the users in a role and create author profiles for them. You can choose the roles using the \"Automatically create author profiles\" setting."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3183
+#: src/modules/multiple-authors/multiple-authors.php:3190
 msgid "Create PublishPress Authors profiles"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3187
+#: src/modules/multiple-authors/multiple-authors.php:3194
 msgid "Synchronize PublishPress Authors Fields and user profile fields"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3188
+#: src/modules/multiple-authors/multiple-authors.php:3195
 msgid "This will update all the author profiles in PublishPress Authors to match the default WordPress fields for each user."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3194
+#: src/modules/multiple-authors/multiple-authors.php:3201
 msgid "Synchronize the author and user URLs"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3195
+#: src/modules/multiple-authors/multiple-authors.php:3202
 msgid "This will update all the Author URLs in PublishPress Authors to match the default WordPress URLs for each user."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3201
-#: src/modules/multiple-authors/multiple-authors.php:3203
+#: src/modules/multiple-authors/multiple-authors.php:3208
+#: src/modules/multiple-authors/multiple-authors.php:3210
 msgid "Create Author Categories"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3202
+#: src/modules/multiple-authors/multiple-authors.php:3209
 msgid "This will create author categories table if missing and add default categories."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3215
+#: src/modules/multiple-authors/multiple-authors.php:3222
 msgid "Copy Co-Authors Plus Data"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3216
+#: src/modules/multiple-authors/multiple-authors.php:3223
 msgid "This action will copy the authors from the plugin Co-Authors Plus allowing you to migrate to PublishPress Authors without losing any data. This action can be run multiple times."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3226
+#: src/modules/multiple-authors/multiple-authors.php:3233
 msgid "Delete Connections Between Author Profiles and Users"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3227
+#: src/modules/multiple-authors/multiple-authors.php:3234
 msgid "This action can reset the PublishPress Authors data before using other maintenance options. It will delete all author profiles that are mapped to a WordPress user account. This will not delete the WordPress user accounts, but any links between the posts and author profiles will be lost."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3228
+#: src/modules/multiple-authors/multiple-authors.php:3235
 msgid "Delete all authors mapped to users"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3233
+#: src/modules/multiple-authors/multiple-authors.php:3240
 msgid "Delete Guest Authors"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3234
+#: src/modules/multiple-authors/multiple-authors.php:3241
 msgid "This action can reset the PublishPress Authors data before using other maintenance options. Guest authors are author profiles that are not mapped to a WordPress user account. This action will delete all guest authors."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3235
+#: src/modules/multiple-authors/multiple-authors.php:3242
 msgid "Delete all guest authors"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3241
+#: src/modules/multiple-authors/multiple-authors.php:3248
 msgid "Please be careful clicking these buttons. Before clicking, we recommend taking a site backup in case anything goes wrong."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3464
+#: src/modules/multiple-authors/multiple-authors.php:3471
 msgid "Author Profiles"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3467
+#: src/modules/multiple-authors/multiple-authors.php:3474
 msgid "Integration"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3468
+#: src/modules/multiple-authors/multiple-authors.php:3475
 msgid "Maintenance"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:3469
+#: src/modules/multiple-authors/multiple-authors.php:3476
 msgid "Advanced"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4124
+#: src/modules/multiple-authors/multiple-authors.php:4131
 msgid "Invalid nonce"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4128
+#: src/modules/multiple-authors/multiple-authors.php:4135
 msgid "Access denied"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4301
+#: src/modules/multiple-authors/multiple-authors.php:4308
 msgid "Error. Author terms could not be reseted."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4312
+#: src/modules/multiple-authors/multiple-authors.php:4319
 msgid "Maintenance completed successfully."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4431
-#: src/modules/multiple-authors/multiple-authors.php:4462
+#: src/modules/multiple-authors/multiple-authors.php:4438
+#: src/modules/multiple-authors/multiple-authors.php:4469
 msgid "Collecting data..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4432
-#: src/modules/multiple-authors/multiple-authors.php:4463
+#: src/modules/multiple-authors/multiple-authors.php:4439
+#: src/modules/multiple-authors/multiple-authors.php:4470
 msgid "Finishing the process..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4433
+#: src/modules/multiple-authors/multiple-authors.php:4440
 #, php-format
 msgid "Done! %d posts were updated."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4435
+#: src/modules/multiple-authors/multiple-authors.php:4442
 msgid "Updating author field on posts..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4436
+#: src/modules/multiple-authors/multiple-authors.php:4443
 #, php-format
 msgid "Updated %1$d of %2$d posts..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4461
+#: src/modules/multiple-authors/multiple-authors.php:4468
 msgid "Sync author and user URLs"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4464
+#: src/modules/multiple-authors/multiple-authors.php:4471
 #, php-format
 msgid "Done! %d authors were updated."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4466
+#: src/modules/multiple-authors/multiple-authors.php:4473
 msgid "Updating authors slug..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4467
+#: src/modules/multiple-authors/multiple-authors.php:4474
 #, php-format
 msgid "Updated %1$d of %2$d authors..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4501
+#: src/modules/multiple-authors/multiple-authors.php:4508
 msgid "Creating missed post authors...."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4504
+#: src/modules/multiple-authors/multiple-authors.php:4511
 msgid "Copy Co-Authors Plus data"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4505
+#: src/modules/multiple-authors/multiple-authors.php:4512
 msgid "Deactivating Co-uthors Plus..."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4506
+#: src/modules/multiple-authors/multiple-authors.php:4513
 msgid "Done! Co-Authors Plus is deactivated."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4507
+#: src/modules/multiple-authors/multiple-authors.php:4514
 msgid "Deactivate Co-Authors Plus"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:4508
+#: src/modules/multiple-authors/multiple-authors.php:4515
 msgid "Done! Co-Authors Plus data was copied."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5196
+#: src/modules/multiple-authors/multiple-authors.php:5203
 msgid "It looks like you have Co-Authors Plus installed."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5197
+#: src/modules/multiple-authors/multiple-authors.php:5204
 msgid "Please click here and read this guide!"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5280
+#: src/modules/multiple-authors/multiple-authors.php:5287
 msgid "PublishPress Authors could not complete the background database update for Permissions integration."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5281
+#: src/modules/multiple-authors/multiple-authors.php:5288
 msgid "PublishPress Authors is waiting to complete the background database update for Permissions integration."
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5287
+#: src/modules/multiple-authors/multiple-authors.php:5294
 msgid "Run the update manually"
 msgstr ""
 
-#: src/modules/multiple-authors/multiple-authors.php:5770
+#: src/modules/multiple-authors/multiple-authors.php:5777
 msgid "Guest Author cannot login on the site."
 msgstr ""
 
