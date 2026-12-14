@@ -433,6 +433,11 @@ class Authors_Widget extends WP_Widget
             $pagination = false;
         }
 
+        // Pagination links can contain request data that later passes through do_shortcode().
+        if (is_string($pagination)) {
+            $pagination = str_replace(['[', ']'], ['&#91;', '&#93;'], $pagination);
+        }
+
         $navigation_results = $authors;
         if (isset($instance['layout']) && $instance['layout'] === 'authors_index'
             && (isset($author_results['page']) || !empty($_GET['ppma_author_letter']))) {

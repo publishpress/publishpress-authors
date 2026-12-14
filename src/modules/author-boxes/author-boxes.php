@@ -3430,7 +3430,8 @@ class MA_Author_Boxes extends Module
 
         $html_output = do_shortcode('[publishpress_authors_box layout="'. $layout .'"]');
 
-        return $html_output;
+        // Prevent the later the_content shortcode pass from interpreting rendered HTML.
+        return str_replace(['[', ']'], ['&#91;', '&#93;'], $html_output);
     }
 
     /**
