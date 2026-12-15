@@ -425,7 +425,9 @@ if (!class_exists('MA_Multiple_Authors')) {
                 return '';
             }
 
-            return '<div ' . get_block_wrapper_attributes() . '>' . $content . '</div>';
+            $html_output = '<div ' . get_block_wrapper_attributes() . '>' . $content . '</div>';
+            // Prevent the later the_content shortcode pass from interpreting rendered HTML.
+            return str_replace(['[', ']'], ['&#91;', '&#93;'], $html_output);
         }
 
         /**

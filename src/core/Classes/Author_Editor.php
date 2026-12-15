@@ -1082,6 +1082,7 @@ class Author_Editor
         }
 
         $updated = 0;
+        $skipped = 0;
 
         foreach ($terms_ids as $term_id) {
             if ($do_action === 'update_mapped_author_data') {
@@ -1093,6 +1094,11 @@ class Author_Editor
 
                 Author::update_author_from_user($term_id, $author->user_id);
             } elseif ($do_action === 'convert_into_guest_author') {
+                if (!self::can_convert_author_into_guest_author($term_id)) {
+                    $skipped++;
+                    continue;
+                }
+
                 Author::convert_into_guest_author($term_id);
             } elseif ($do_action === 'update_post_count') {
                 wp_update_term_count($term_id, 'author');
@@ -1103,7 +1109,44 @@ class Author_Editor
 
         $redirect_to = add_query_arg('bulk_update_author', $updated, $redirect_to);
 
+        if ($skipped > 0) {
+            $redirect_to = add_query_arg('bulk_skipped_author', $skipped, $redirect_to);
+        }
+
         return $redirect_to;
+    }
+
+    /**
+     * Check whether the current user can change the role of an author's linked user account.
+     *
+     * @param int $term_id Author term ID.
+     *
+     * @return bool
+     */
+    private static function can_convert_author_into_guest_author($term_id)
+    {
+        $user_id = (int) get_term_meta($term_id, 'user_id', true);
+
+        if ($user_id === 0) {
+            return true;
+        }
+
+        if (!current_user_can('edit_user', $user_id)) {
+            return false;
+        }
+
+        $user = get_user_by('id', $user_id);
+
+        if (
+            $user
+            && in_array('administrator', (array) $user->roles, true)
+            && !current_user_can('promote_users')
+            && !current_user_can('manage_options')
+        ) {
+            return false;
+        }
+
+        return true;
     }
 
     /**
@@ -1132,6 +1175,21 @@ class Author_Editor
             }
 
             echo '</p></div>';
+        }
+
+        if (!empty($_REQUEST['bulk_skipped_author'])) {
+            $count = absint($_REQUEST['bulk_skipped_author']);
+            $message = sprintf(
+                _n(
+                    'Skipped %d author because you do not have permission to change its linked user account.',
+                    'Skipped %d authors because you do not have permission to change their linked user accounts.',
+                    $count,
+                    'publishpress-authors'
+                ),
+                number_format_i18n($count)
+            );
+
+            echo '<div class="notice notice-warning is-dismissible"><p>' . esc_html($message) . '</p></div>';
         }
     }
 
@@ -1392,6 +1450,8 @@ class Author_Editor
             'capabilities',
             'user_capabilities',
             $wpdb->prefix . 'capabilities',
+            'user_login',
+            'user_email',
             'user_pass',
             'user_activation_key',
             'user_status',

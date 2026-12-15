@@ -22,6 +22,7 @@
  */
 
 use MultipleAuthors\Classes\Legacy\Module;
+use MultipleAuthors\Classes\Author_Editor;
 use MultipleAuthors\Classes\Objects\Author;
 use MultipleAuthors\Classes\Utils;
 use MultipleAuthors\Factory;
@@ -199,6 +200,8 @@ class MA_Author_Custom_Fields extends Module
             'publicly_queryable' => false,
             'show_ui' => true,
             'show_in_menu' => false,
+            'capability_type' => ['ppmacf_field', 'ppmacf_fields'],
+            'capabilities' => $this->getCustomFieldCapabilities(),
             'map_meta_cap' => true,
             'has_archive' => self::POST_TYPE_CUSTOM_FIELDS,
             'hierarchical' => false,
@@ -206,6 +209,36 @@ class MA_Author_Custom_Fields extends Module
             'supports' => ['title', 'slug'],
         ];
         register_post_type(self::POST_TYPE_CUSTOM_FIELDS, $postTypeArgs);
+    }
+
+    /**
+     * Get the capabilities required to manage custom author fields.
+     *
+     * @return array
+     */
+    private function getCustomFieldCapabilities()
+    {
+        $manage_capability = apply_filters(
+            'pp_multiple_authors_manage_custom_fields_cap',
+            'ppma_manage_custom_fields'
+        );
+
+        return [
+            'edit_post' => $manage_capability,
+            'read_post' => $manage_capability,
+            'delete_post' => $manage_capability,
+            'edit_posts' => $manage_capability,
+            'edit_others_posts' => $manage_capability,
+            'publish_posts' => $manage_capability,
+            'read_private_posts' => $manage_capability,
+            'delete_posts' => $manage_capability,
+            'delete_private_posts' => $manage_capability,
+            'delete_published_posts' => $manage_capability,
+            'delete_others_posts' => $manage_capability,
+            'edit_private_posts' => $manage_capability,
+            'edit_published_posts' => $manage_capability,
+            'create_posts' => $manage_capability,
+        ];
     }
 
     /**
@@ -535,6 +568,10 @@ class MA_Author_Custom_Fields extends Module
 
         if (! empty($posts)) {
             foreach ($posts as $post) {
+                if (self::isReservedFieldSlug($post->post_name)) {
+                    continue;
+                }
+
                 if ($include_disabled || self::getFieldMeta($post->ID, 'field_status') !== 'off') {
                     $fields[$post->post_name] = [
                         'name'        => $post->post_name,
@@ -633,7 +670,7 @@ class MA_Author_Custom_Fields extends Module
     public function sanitizeFieldName($newValue, $single, $args)
     {
         if ($args['id'] === self::META_PREFIX . 'slug') {
-            $newValue = $this->slugify($newValue);
+            $newValue = $this->normalizeFieldSlug($newValue);
         }
 
         return $newValue;
@@ -651,6 +688,39 @@ class MA_Author_Custom_Fields extends Module
         $string = preg_replace('/[^a-z0-9_]/', '', $string);
 
         return $string;
+    }
+
+    /**
+     * Keep reserved WordPress user-field names out of custom author field slugs.
+     *
+     * @param string $slug Field slug.
+     *
+     * @return string
+     */
+    private function normalizeFieldSlug($slug)
+    {
+        $slug = $this->slugify($slug);
+
+        if (self::isReservedFieldSlug($slug)) {
+            $slug .= '_field';
+        }
+
+        return $slug;
+    }
+
+    /**
+     * Check whether a slug belongs to a sensitive or reserved WordPress user field.
+     *
+     * @param string $slug Field slug.
+     *
+     * @return bool
+     */
+    private static function isReservedFieldSlug($slug)
+    {
+        $slug = strtolower((string) $slug);
+
+        return Author_Editor::is_sensitive_user_field($slug)
+            || in_array($slug, ['user_login', 'user_email'], true);
     }
 
     /**
@@ -694,10 +764,12 @@ class MA_Author_Custom_Fields extends Module
     {
         global $wpdb;
 
+        $slug = $this->normalizeFieldSlug($args['value']);
+
         $wpdb->update(
             $wpdb->prefix . 'posts',
             [
-                'post_name' => sanitize_title($args['value']),
+                'post_name' => $slug,
             ],
             [
                 'ID' => (int)$args['id'],

@@ -1383,6 +1383,10 @@ class MA_Author_Boxes extends Module
             return $html;
         }
 
+        if (get_post_type($author_box_id) !== self::POST_TYPE_BOXES) {
+            return $html;
+        }
+
         $editor_data = self::get_author_boxes_layout_meta_values($author_box_id);
 
         if (!is_array($editor_data)) {
@@ -2135,7 +2139,7 @@ class MA_Author_Boxes extends Module
                                 <<?php echo esc_html($args['title_html_tag']['value']); ?> class="widget-title box-header-title"><?php echo esc_html($args['title_text']['value']); ?></<?php echo esc_html($args['title_html_tag']['value']); ?>>
                             <?php endif; ?>
                         <?php endif; ?>
-                        <span class="ppma-layout-prefix"><?php echo html_entity_decode($args['box_tab_layout_prefix']['value']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+                        <span class="ppma-layout-prefix"><?php echo wp_kses_post(html_entity_decode($args['box_tab_layout_prefix']['value'])); ?></span>
                         <<?php echo ($li_style ? 'div' : 'span'); ?> class="ppma-author-category-wrap">
                             <?php
                             $author_category_index = 0;
@@ -2534,7 +2538,7 @@ class MA_Author_Boxes extends Module
                                 <?php endif; ?>
                             <?php $author_category_index++; endforeach; ?>
                         </<?php echo ($li_style ? 'div' : 'span'); ?>>
-                        <span class="ppma-layout-suffix"><?php echo html_entity_decode($args['box_tab_layout_suffix']['value']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+                        <span class="ppma-layout-suffix"><?php echo wp_kses_post(html_entity_decode($args['box_tab_layout_suffix']['value'])); ?></span>
                         <?php echo $authors_shortcode_output; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
                     </<?php echo ($li_style ? 'div' : 'span'); ?>>
                     <!--end code -->
@@ -3430,7 +3434,8 @@ class MA_Author_Boxes extends Module
 
         $html_output = do_shortcode('[publishpress_authors_box layout="'. $layout .'"]');
 
-        return $html_output;
+        // Prevent the later the_content shortcode pass from interpreting rendered HTML.
+        return str_replace(['[', ']'], ['&#91;', '&#93;'], $html_output);
     }
 
     /**
