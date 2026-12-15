@@ -3,7 +3,7 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-POTOMATIC_DIR="$PROJECT_DIR/vendor/publishpress/translations/potomatic"
+POTOMATIC_DIR="$PROJECT_DIR/vendor/publishpress/translations"
 
 if [[ ! -f "$POTOMATIC_DIR/package.json" ]]; then
     echo "Potomatic is missing. Run composer install first." >&2

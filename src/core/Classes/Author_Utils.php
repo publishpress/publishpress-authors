@@ -141,7 +141,9 @@ abstract class Author_Utils
         }
 
             if (!empty($avatar_attachment_id)) {
-                $url = wp_get_attachment_image_url($avatar_attachment_id, $size);
+                // The Media API expects a registered size name or a [width, height] array.
+                $image_size = is_numeric($size) ? [(int)$size, (int)$size] : $size;
+                $url        = wp_get_attachment_image_url($avatar_attachment_id, $image_size);
             }
         }
 

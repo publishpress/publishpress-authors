@@ -154,9 +154,9 @@ class SchemaFacade
         $existing_person_ids = [];
 
         // Collect existing Person schema IDs to avoid duplicates
-        foreach ($data as $piece) {
+        foreach ($data as $key => $piece) {
             if (isset($piece['@type']) && $piece['@type'] === 'Person' && isset($piece['@id'])) {
-                $existing_person_ids[] = $piece['@id'];
+                $existing_person_ids[$piece['@id']] = $key;
             }
         }
 
@@ -183,10 +183,14 @@ class SchemaFacade
 
                     $ids[]     = [ '@id' => $author_data['@id'] ];
 
-                    // Only add to graph if not already present
-                    if (!in_array($author_data['@id'], $existing_person_ids)) {
+                    if (isset($existing_person_ids[$author_data['@id']])) {
+                        // Yoast already added this person (the post's main author), so merge
+                        // our data, which includes the author fields mapped to schema properties.
+                        $existing_key = $existing_person_ids[$author_data['@id']];
+                        $data[$existing_key] = array_merge($data[$existing_key], $author_data);
+                    } else {
                         $data[] = $author_data;
-                        $existing_person_ids[] = $author_data['@id'];
+                        $existing_person_ids[$author_data['@id']] = array_key_last($data);
                     }
 
                     $authors_schema_data[$author->user_email] = $author_data;
