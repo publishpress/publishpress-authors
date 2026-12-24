@@ -333,6 +333,8 @@ class Author
      * Remove the link between the author and user. Convert into a guest author.
      *
      * @param $term_id
+     *
+     * @return int|\WP_Error User ID, or an error when the user account can't be created or updated.
      */
     public static function convert_into_guest_author($term_id)
     {
@@ -348,7 +350,12 @@ class Author
                 'ID'   => (int)$userId,
                 'role' => Author_Editor::GUEST_AUTHOR_ROLE
             ];
-            wp_update_user($user_data);
+            $result = wp_update_user($user_data);
+
+            if (is_wp_error($result)) {
+                return $result;
+            }
+
             update_term_meta($term_id, 'user_id', $userId);
             update_term_meta($term_id, 'user_id_' . $userId, $userId);
         } else {
@@ -366,12 +373,16 @@ class Author
             );
             $userId = wp_insert_user($user_data);
 
-            if (!is_wp_error($userId)) {
-                update_term_meta($term_id, 'user_email', $new_author_email);
-                update_term_meta($term_id, 'user_id', $userId);
-                update_term_meta($term_id, 'user_id_' . $userId, $userId);
+            if (is_wp_error($userId)) {
+                return $userId;
             }
+
+            update_term_meta($term_id, 'user_email', $new_author_email);
+            update_term_meta($term_id, 'user_id', $userId);
+            update_term_meta($term_id, 'user_id_' . $userId, $userId);
         }
+
+        return (int)$userId;
     }
 
     /**
