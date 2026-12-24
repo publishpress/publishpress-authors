@@ -1099,7 +1099,12 @@ class Author_Editor
                     continue;
                 }
 
-                Author::convert_into_guest_author($term_id);
+                $result = Author::convert_into_guest_author($term_id);
+
+                if (is_wp_error($result)) {
+                    self::add_author_editor_error(self::get_convert_author_error_message($term_id, $result));
+                    continue;
+                }
             } elseif ($do_action === 'update_post_count') {
                 wp_update_term_count($term_id, 'author');
             }
@@ -1114,6 +1119,35 @@ class Author_Editor
         }
 
         return $redirect_to;
+    }
+
+    /**
+     * Get the message shown when an author can't be converted into a guest author with a user account.
+     *
+     * @param int $term_id Author term ID.
+     * @param WP_Error $error Error from the user account creation or update.
+     *
+     * @return string
+     */
+    private static function get_convert_author_error_message($term_id, $error)
+    {
+        $author = Author::get_by_term_id($term_id);
+
+        $message = sprintf(
+            /* translators: 1: author name, 2: error message */
+            __('"%1$s" was not converted. %2$s', 'publishpress-authors'),
+            is_object($author) ? $author->display_name : $term_id,
+            wp_strip_all_tags($error->get_error_message())
+        );
+
+        if (in_array($error->get_error_code(), ['existing_user_login', 'existing_user_email'], true)) {
+            $message .= ' ' . __(
+                'To use the existing user account, edit the author and select it in the "Registered User" field.',
+                'publishpress-authors'
+            );
+        }
+
+        return $message;
     }
 
     /**
