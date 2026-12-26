@@ -247,7 +247,10 @@ jQuery(document).ready(function ($) {
                 var $targetList = getAvailableCategoryList(authorsSearch.closest("div"), e.params.data);
 
                 if ($targetList.length) {
-                    $targetList.append(window.htmlEnDeCode.htmlDecode(template(e.params.data)));
+                    // The template escapes {{ data.display_name }}; appending it directly keeps
+                    // that escaping. Running htmlDecode() on it first would turn an entity-encoded
+                    // author name (e.g. a stored &lt;img onerror&gt;) back into live markup.
+                    $targetList.append(template(e.params.data));
                 }
 
                 authorsSearch.val(null).trigger("change");
@@ -481,15 +484,16 @@ jQuery(document).ready(function ($) {
                         $authorList = $quickEditTr.find('.authors-current-user-can-assign:first');
                     }
 
+                    // Append the escaped template output directly. htmlDecode() here would reverse
+                    // the template's escaping and let an entity-encoded author display name
+                    // (copied from the term name into data-author-display-name) execute as markup.
                     $authorList.append(
-                        window.htmlEnDeCode.htmlDecode(
-                            listItemTmpl({
-                                'display_name': $(this).data('author-display-name'),
-                                'id': $(this).data('author-term-id'),
-                                'is_guest': $(this).data('author-is-guest'),
-                                'category_id': $(this).data('author-category-id')
-                            })
-                        )
+                        listItemTmpl({
+                            'display_name': $(this).data('author-display-name'),
+                            'id': $(this).data('author-term-id'),
+                            'is_guest': $(this).data('author-is-guest'),
+                            'category_id': $(this).data('author-category-id')
+                        })
                     );
                 });
 
