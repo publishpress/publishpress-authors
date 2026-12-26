@@ -263,6 +263,9 @@ class Authors_Widget extends WP_Widget
                 'noResults'     => esc_html__('No authors found.', 'publishpress-authors'),
                 'loading'       => esc_html__('Loading authors...', 'publishpress-authors'),
                 'loadError'     => esc_html__('Unable to load authors.', 'publishpress-authors'),
+                // Same-origin endpoint the index filter must use. The client must not read the
+                // request URL from DOM markup, which lower-privileged post content can forge.
+                'ajaxUrl'       => esc_url_raw(admin_url('admin-ajax.php')),
             ]
         );
     }
