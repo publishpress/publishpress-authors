@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) {
             ?>
             <div class="author_index_<?php echo esc_attr($index); ?> author_<?php echo esc_attr($author->slug); ?> ppma-author-entry ppma-col-md-3 ppma-col-sm-4 ppma-col-12">
                 <div class="name-row"><a href="<?php echo esc_url($author->link); ?>" class="<?php echo esc_attr($context['item_class']); ?>" rel="author" title="<?php echo esc_attr($author->display_name); ?>">
-                    <h4><?php echo $author->display_name; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></h4>
+                    <h4><?php echo esc_html($author->display_name); ?></h4>
                     </a>
                     <a href="<?php echo esc_url($author->link); ?>" title="<?php echo esc_attr($author->display_name); ?>">
                     <?php if ($author->get_avatar()) : ?>

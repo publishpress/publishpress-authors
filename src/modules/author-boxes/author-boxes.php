@@ -2046,8 +2046,13 @@ class MA_Author_Boxes extends Module
                 $author_categories_group_option = !empty($args['author_categories_group_option']['value']) ? $args['author_categories_group_option']['value'] : 'inline';
                 $author_categories_title_option = !empty($args['author_categories_title_option']['value']) ? $args['author_categories_title_option']['value'] : '';
                 $author_categories_title_html_tag = !empty($args['author_categories_title_html_tag']['value']) ? $args['author_categories_title_html_tag']['value'] : 'span';
-                $author_categories_title_prefix = !empty($args['author_categories_title_prefix']['value']) ? html_entity_decode($args['author_categories_title_prefix']['value']) : '';
-                $author_categories_title_suffix = !empty($args['author_categories_title_suffix']['value']) ? html_entity_decode($args['author_categories_title_suffix']['value']) : '';
+                // Restrict the category-title element to known wrapper tags; the value is used as a raw tag name below.
+                $ppma_allowed_title_tags = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'div', 'span', 'p'];
+                if (!in_array(strtolower($author_categories_title_html_tag), $ppma_allowed_title_tags, true)) {
+                    $author_categories_title_html_tag = 'span';
+                }
+                $author_categories_title_prefix = !empty($args['author_categories_title_prefix']['value']) ? wp_kses_post(html_entity_decode($args['author_categories_title_prefix']['value'])) : '';
+                $author_categories_title_suffix = !empty($args['author_categories_title_suffix']['value']) ? wp_kses_post(html_entity_decode($args['author_categories_title_suffix']['value'])) : '';
             }
         }
 
@@ -2290,7 +2295,7 @@ class MA_Author_Boxes extends Module
                                                                     $profile_field_html  = '';
 
                                                                     if (!empty(trim($profile_before_display_prefix))) {
-                                                                        $profile_field_html  .= '<span class="ppma-author-field-meta-prefix"> '. $profile_before_display_prefix .' </span>';
+                                                                        $profile_field_html  .= '<span class="ppma-author-field-meta-prefix"> '. wp_kses_post(html_entity_decode($profile_before_display_prefix)) .' </span>';
                                                                     }
                                                                     $profile_field_html .= '<'. esc_html($profile_html_tag) .'';
                                                                     $profile_field_html .= ' class="ppma-author-'. esc_attr($key) .'-profile-data ppma-author-field-meta '. esc_attr('ppma-author-field-type-' . $data['type']) .'"';
@@ -2320,7 +2325,7 @@ class MA_Author_Boxes extends Module
                                                                     }
                                                                     $profile_field_html .= '</'. esc_html($profile_html_tag) .'>';
                                                                     if (!empty(trim($profile_after_display_suffix))) {
-                                                                        $profile_field_html  .= '<span class="ppma-author-field-meta-suffix"> '. $profile_after_display_suffix .' </span>';
+                                                                        $profile_field_html  .= '<span class="ppma-author-field-meta-suffix"> '. wp_kses_post(html_entity_decode($profile_after_display_suffix)) .' </span>';
                                                                     }
                                                                     ?>
                                                                     <?php
@@ -2406,7 +2411,7 @@ class MA_Author_Boxes extends Module
                                                                 $display_name_markup .= '<' . $author_categories_title_html_tag . ' class="ppma-category-group-title">' . $author_categories_title_prefix . '' . $author_category_data['singular_title'] . '' . $author_categories_title_suffix . '</' . $author_categories_title_html_tag . '>';
                                                             endif;
                                                             if ($global_author_index < $author_counts - 1) {
-                                                                $display_name_markup .= html_entity_decode($author_separator);
+                                                                $display_name_markup .= wp_kses_post(html_entity_decode($author_separator));
                                                             }
                                                             $display_name_markup .= '</'. esc_html($args['name_html_tag']['value']) .'>';
                                                         endif; ?>
@@ -2519,7 +2524,7 @@ class MA_Author_Boxes extends Module
                                                                 <?php endif; ?>
                                                             </<?php echo ($li_style ? 'div' : 'span'); ?>>
                                                         <?php if (empty($args['name_show']['value']) && $global_author_index < $author_counts - 1) {
-                                                            echo html_entity_decode($author_separator); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+                                                            echo wp_kses_post(html_entity_decode($author_separator)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
                                                         } ?>
                                                     <?php endif; ?>
                                                     <?php if ($li_style) : ?>
@@ -2560,7 +2565,7 @@ class MA_Author_Boxes extends Module
         <?php if ($admin_preview || is_admin()) : ?>
             <div class="pp-author-boxes-editor-preview-styles">
                 <style>
-                    <?php echo html_entity_decode($custom_styles); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+                    <?php echo str_replace('<', '', html_entity_decode($custom_styles)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
                 </style>
             </div>
         <?php else : ?>
@@ -2576,10 +2581,10 @@ class MA_Author_Boxes extends Module
 
                 if ($style_location === 'inline') {
                     // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-                    echo '<style>' . html_entity_decode($custom_styles) . '</style>';
+                    echo '<style>' . str_replace('<', '', html_entity_decode($custom_styles)) . '</style>';
                 } else {
                     // Store for footer output
-                    $ppma_custom_styles[$box_post_id] = html_entity_decode($custom_styles);
+                    $ppma_custom_styles[$box_post_id] = str_replace('<', '', html_entity_decode($custom_styles));
                 }
             }
             ?>

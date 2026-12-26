@@ -46,7 +46,7 @@ if (!defined('ABSPATH')) {
                             <div class="tease-author">
                                 <div class="author-index-author-name">
                                     <a href="<?php echo esc_url($author->link); ?>" class="<?php echo esc_attr($context['item_class']); ?>" rel="author" title="<?php echo esc_attr($author->display_name); ?>">
-                                        <?php echo $author->display_name; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+                                        <?php echo esc_html($author->display_name); ?>
                                     </a>
                                 </div>
                             </div>
