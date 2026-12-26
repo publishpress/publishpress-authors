@@ -90,6 +90,12 @@ class AuthorBoxesAjax
                 'Security error. Kindly reload this page and try again',
                 'publishpress-authors'
             );
+        } elseif (!current_user_can(apply_filters('pp_multiple_authors_manage_layouts_cap', 'ppma_manage_layouts'))) {
+            $response['status']  = 'error';
+            $response['content'] = esc_html__(
+                'You do not have permission to perform this action.',
+                'publishpress-authors'
+            );
         } else {
             $legacyPlugin = Factory::getLegacyPlugin();
             $enable_font_awesome = isset($legacyPlugin->modules->multiple_authors->options->enable_font_awesome)
@@ -285,8 +291,8 @@ if (!empty($args['author_categories_group']['value'])) {
         $author_categories_group_option = !empty($args['author_categories_group_option']['value']) ? $args['author_categories_group_option']['value'] : 'inline';
         $author_categories_title_option = !empty($args['author_categories_title_option']['value']) ? $args['author_categories_title_option']['value'] : '';
         $author_categories_title_html_tag = !empty($args['author_categories_title_html_tag']['value']) ? $args['author_categories_title_html_tag']['value'] : 'span';
-        $author_categories_title_prefix = !empty($args['author_categories_title_prefix']['value']) ? html_entity_decode($args['author_categories_title_prefix']['value']) : '';
-        $author_categories_title_suffix = !empty($args['author_categories_title_suffix']['value']) ? html_entity_decode($args['author_categories_title_suffix']['value']) : '';
+        $author_categories_title_prefix = !empty($args['author_categories_title_prefix']['value']) ? wp_kses_post(html_entity_decode($args['author_categories_title_prefix']['value'])) : '';
+        $author_categories_title_suffix = !empty($args['author_categories_title_suffix']['value']) ? wp_kses_post(html_entity_decode($args['author_categories_title_suffix']['value'])) : '';
     }
 }
 
@@ -338,7 +344,7 @@ $hide_for_categories_string = "[$hide_for_categories]";
         </?php endif; ?>
     </<?php echo esc_html($args['title_html_tag']['value']); ?>>
 <?php endif; ?>
-    <span class="ppma-layout-prefix"><?php echo html_entity_decode($args['box_tab_layout_prefix']['value']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+    <span class="ppma-layout-prefix"><?php echo wp_kses_post(html_entity_decode($args['box_tab_layout_prefix']['value'])); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
     <<?php echo ($li_style ? 'div' : 'span'); ?> class="ppma-author-category-wrap">
     </?php
     $author_category_index = 0;
@@ -683,7 +689,7 @@ endif ?>
 <?php endif; ?>
                         </<?php echo ($li_style ? 'div' : 'span'); ?>>
 <?php if (empty($args['name_show']['value'])) : ?>
-                        </?php if ($global_author_index < $author_counts - 1) : ?> <?php echo html_entity_decode($author_separator); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></?php endif; ?>
+                        </?php if ($global_author_index < $author_counts - 1) : ?> <?php echo wp_kses_post(html_entity_decode($author_separator)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></?php endif; ?>
 <?php endif; ?>
                     </?php endif; ?>
 <?php if ($li_style) : ?>
@@ -702,7 +708,7 @@ endif ?>
         </?php endif; ?>
     </?php $author_category_index++; endforeach; ?>
 </<?php echo ($li_style ? 'div' : 'span'); ?>>
-<span class="ppma-layout-suffix"><?php echo html_entity_decode($args['box_tab_layout_suffix']['value']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+<span class="ppma-layout-suffix"><?php echo wp_kses_post(html_entity_decode($args['box_tab_layout_suffix']['value'])); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 <?php echo $authors_shortcode_output; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 </<?php echo ($li_style ? 'div' : 'span'); ?>>
 <?php
@@ -720,7 +726,7 @@ $custom_styles = AuthorBoxesStyles::getCustomCssFieldStyles($args, $custom_style
 
 ?>
 <style>
-    <?php echo html_entity_decode($custom_styles); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+    <?php echo str_replace('<', '', html_entity_decode($custom_styles)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 <?php echo "\n"; ?></style>
             <?php
             $response['content'] = ob_get_clean();
