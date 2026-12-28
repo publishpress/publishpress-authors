@@ -224,9 +224,6 @@ class MA_Author_Custom_Fields extends Module
         );
 
         return [
-            'edit_post' => $manage_capability,
-            'read_post' => $manage_capability,
-            'delete_post' => $manage_capability,
             'edit_posts' => $manage_capability,
             'edit_others_posts' => $manage_capability,
             'publish_posts' => $manage_capability,
